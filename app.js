@@ -13,7 +13,8 @@ const state = {
     selectedTechId: 'hbm',
     selectedSubNodeId: 'hbm4_foundry',
     currentPage: 1,
-    pageSize: 30
+    pageSize: 30,
+    onlySummarized: false
 };
 
 // 카테고리 이름과 CSS 클래스 맵핑
@@ -144,6 +145,17 @@ function setupEventListeners() {
         });
     }
 
+    // 3-2. 요약 완료 기사만 보기 (Impact N/A 숨김) 토글 스위치 이벤트
+    const summarizedToggle = document.getElementById('summarized-only-toggle');
+    if (summarizedToggle) {
+        summarizedToggle.addEventListener('change', (e) => {
+            state.onlySummarized = Boolean(e.target.checked);
+            state.currentPage = 1;
+            renderArticles();
+            renderStats();
+        });
+    }
+
     // 4. 정렬 탭 버튼 이벤트
     const sortTabs = document.querySelectorAll('.sort-tab');
     if (sortTabs && sortTabs.length > 0) {
@@ -252,9 +264,232 @@ function parseCanonicalDate(dateStr) {
     return -1;
 }
 
+// AI 요약 및 Impact 점수 산정 완료 여부 판별
+function isArticleSummarized(article) {
+    if (!article) return false;
+    const impact = article.investment_impact;
+    const hasImpact = impact !== null && impact !== undefined && impact !== '' && !isNaN(Number(impact));
+    const hasSummary = Boolean(article.summary && String(article.summary).trim().length > 0);
+    return hasImpact && hasSummary;
+}
+
+// ==========================================================
+// 실시간 최신순 24시간 중복 기사 그룹핑 및 대표 기사 선정 엔진
+// ==========================================================
+const TWENTY_FOUR_HOURS_MS = 24 * 60 * 60 * 1000;
+
+const TITLE_STOPWORDS = new Set([
+    // 뉴스 상투어 및 일반 동사/수식어
+    '관련', '통해', '위해', '대한', '이번', '올해', '내년', '최근', '향후', '전망', '예상', '기대', '분석',
+    '발표', '공개', '출시', '개최', '추진', '확대', '강화', '본격', '본격화', '나선다', '나서', '돌입', '속도',
+    '주목', '부상', '급증', '상승', '하락', '돌파', '최대', '최초', '세계', '글로벌', '국내', '한국', '미국', '중국', '일본',
+    '기업', '업계', '시장', '산업', '기술', '개발', '양산', '공급', '수주', '계약', '협력', '투자', '인수', '전략',
+    '기반', '활용', '적용', '도입', '구축', '지원', '선정', '과제', '정부', '사업', '분야', '시대', '차세대', '미래',
+    '핵심', '경쟁', '주도권', '패권', '생태계', '인프라', '솔루션', '시스템', '플랫폼', '서비스', '제품', '장비', '소재', '부품',
+    '매출', '영업익', '실적', '주가', '수혜', '수혜주', '목표가', '특징주', '단독', '종합', '속보', '영상', '더영상', '포토',
+    '기획', '르포', '기고', '칼럼', '인터뷰', '창간', '특집', '집중', '조명', '현장', '이유', '비결', '위기', '기회',
+    '인사', '수요', '견인', '성장', '성과', '가시화', '규모', '촉각', '검토', '본격', '추격', '전환', '확보', '대응',
+    // 단독 매칭 시 오탐을 유발하는 광범위 산업 일반 명사
+    'ai', '인공지능', '로봇', '반도체', '배터리', '2차전지', '전력', '전력망', '재생에너지', '태양광', '모듈',
+    '에너지', '데이터센터', '클라우드', '컴퓨팅', '통신', '우주', '위성', '양자', '파운드리', '서버'
+]);
+
+const TITLE_SYNONYMS = {
+    '삼전': '삼성전자',
+    '삼성': '삼성전자',
+    'sk하닉': 'sk하이닉스',
+    '하닉': 'sk하이닉스',
+    '하이닉스': 'sk하이닉스',
+    'lg엔솔': 'lg에너지솔루션',
+    '엔솔': 'lg에너지솔루션',
+    '케이티': 'kt',
+    '현대차': '현대자동차',
+    '탈엔비디아': '탈엔비디아',
+    'kb證': 'kb증권',
+    '신한證': '신한투자증권',
+    '하나證': '하나증권',
+    '미래에셋證': '미래에셋증권',
+    'nh證': 'nh투자증권',
+    '삼성證': '삼성증권',
+    '한투證': '한국투자증권',
+    '키움證': '키움증권',
+    '키움': '키움증권'
+};
+
+const KOREAN_JOSA_REGEX = /(은|는|이|가|을|를|의|에|에서|로|으로|과|와|도|만|까지|부터|향|발|용|서)$/;
+
+function cleanArticleTitle(rawTitle) {
+    if (!rawTitle) return '';
+    // 말미 언론사 표기(" - 매일경제", " : 네이버 블로그 - Naver Blog" 등) 제거
+    let cleaned = String(rawTitle).trim()
+        .replace(/\s*:\s*네이버\s*블로그.*$/i, '')
+        .replace(/(\s+-\s+[^-]+)+$/, '');
+    // 대괄호 말머리 코너명 제거
+    cleaned = cleaned.replace(/\[[^\]]{1,14}\]/g, ' ');
+    return cleaned.replace(/\s+/g, ' ').trim();
+}
+
+function extractPublisherName(article) {
+    if (article && article.title) {
+        const match = String(article.title).trim().match(/\s+-\s+([^-]+)$/);
+        if (match && match[1]) {
+            return match[1].trim();
+        }
+    }
+    return extractDomain(article ? article.source_url : '');
+}
+
+function extractTitleCoreKeywords(rawTitle) {
+    if (!rawTitle) return [];
+    let t = cleanArticleTitle(rawTitle);
+    // 주요 한자 약어 표준화
+    t = t.replace(/脫/g, '탈')
+         .replace(/美/g, '미국 ')
+         .replace(/中/g, '중국 ')
+         .replace(/日/g, '일본 ')
+         .replace(/韓/g, '한국 ');
+
+    const rawTokens = t.match(/[가-힣A-Za-z0-9]+/g) || [];
+    const keywordSet = new Set();
+
+    for (let i = 0; i < rawTokens.length; i++) {
+        let w = rawTokens[i].toLowerCase();
+        if (TITLE_SYNONYMS[w]) {
+            w = TITLE_SYNONYMS[w];
+        }
+        // 3글자 이상 한글 포함 단어에서 조사 제거
+        if (/[가-힣]/.test(w) && w.length >= 3) {
+            const stripped = w.replace(KOREAN_JOSA_REGEX, '');
+            if (stripped.length >= 2) {
+                w = stripped;
+            }
+        }
+        if (TITLE_SYNONYMS[w]) {
+            w = TITLE_SYNONYMS[w];
+        }
+        if (w.length < 2) continue;
+        // 순수 숫자, 연도(2027년 등), 분기, 회차 제외
+        if (/^\d+$/.test(w) || /^\d{4}년$/.test(w) || /^\d분기$/.test(w) || /^\d+화$/.test(w)) {
+            continue;
+        }
+        if (TITLE_STOPWORDS.has(w)) continue;
+
+        keywordSet.add(w);
+    }
+
+    return Array.from(keywordSet);
+}
+
+function countKeywordOverlap(kwsA, setB) {
+    let count = 0;
+    for (let i = 0; i < kwsA.length; i++) {
+        if (setB.has(kwsA[i])) {
+            count++;
+            if (count >= 2) return count;
+        }
+    }
+    return count;
+}
+
+// 24시간 이내 동일 이슈 중복 기사 그룹핑 및 대표 기사 선정
+function groupDuplicateArticles(articles) {
+    if (!articles || articles.length === 0) return [];
+
+    // '실시간 최신순'(date) 목록에서만 중복 그룹핑 수행
+    if (state.sortBy !== 'date') {
+        return articles.map(article => ({
+            representative: article,
+            duplicates: []
+        }));
+    }
+
+    const metaList = articles.map(article => {
+        const kws = extractTitleCoreKeywords(article.title);
+        return {
+            article,
+            ts: parseCanonicalDate(article.published_at),
+            cleanTitle: cleanArticleTitle(article.title).toLowerCase(),
+            kws,
+            kwSet: new Set(kws)
+        };
+    });
+
+    const visited = new Uint8Array(metaList.length);
+    const groups = [];
+
+    for (let i = 0; i < metaList.length; i++) {
+        if (visited[i]) continue;
+        visited[i] = 1;
+
+        const base = metaList[i];
+        const members = [base];
+
+        if (base.ts > 0 && (base.kws.length >= 2 || base.cleanTitle.length >= 8)) {
+            for (let j = i + 1; j < metaList.length; j++) {
+                if (visited[j]) continue;
+                const cand = metaList[j];
+                if (cand.ts <= 0) continue;
+
+                const timeDiff = Math.abs(base.ts - cand.ts);
+                if (timeDiff > TWENTY_FOUR_HOURS_MS) {
+                    // 최신순(내림차순) 정렬 상태이므로 24시간을 초과하면 이후 기사는 모두 24시간 밖임
+                    if (base.ts - cand.ts > TWENTY_FOUR_HOURS_MS) {
+                        break;
+                    }
+                    continue;
+                }
+
+                const isExactSameTitle = base.cleanTitle.length >= 8 && base.cleanTitle === cand.cleanTitle;
+                const hasTwoSharedKeywords = base.kws.length >= 2 && cand.kws.length >= 2 &&
+                    countKeywordOverlap(base.kws, cand.kwSet) >= 2;
+
+                if (isExactSameTitle || hasTwoSharedKeywords) {
+                    visited[j] = 1;
+                    members.push(cand);
+                }
+            }
+        }
+
+        if (members.length === 1) {
+            groups.push({
+                representative: base.article,
+                duplicates: []
+            });
+        } else {
+            // 대표 기사 선정: 1순위 AI 요약 완료 기사, 2순위 Impact 최고점 기사, 3순위 최신 기사
+            const sortedMembers = [...members].sort((a, b) => {
+                const sumA = isArticleSummarized(a.article) ? 1 : 0;
+                const sumB = isArticleSummarized(b.article) ? 1 : 0;
+                if (sumB !== sumA) return sumB - sumA;
+
+                const impA = Number(a.article.investment_impact) || 0;
+                const impB = Number(b.article.investment_impact) || 0;
+                if (impB !== impA) return impB - impA;
+
+                return b.ts - a.ts;
+            });
+
+            const repItem = sortedMembers[0];
+            const dupItems = sortedMembers.slice(1).sort((a, b) => b.ts - a.ts);
+
+            groups.push({
+                representative: repItem.article,
+                duplicates: dupItems.map(item => item.article)
+            });
+        }
+    }
+
+    return groups;
+}
+
 // 필터링 적용된 기사 리스트 계산
 function getFilteredArticles() {
     const filtered = state.allArticles.filter(article => {
+        // 0. 요약 완료 기사만 보기 (Impact N/A 숨김) 옵션 필터링
+        if (state.onlySummarized && !isArticleSummarized(article)) {
+            return false;
+        }
+
         // 1. 카테고리 필터링
         if (state.selectedCategory !== 'all' && String(article.category_id) !== state.selectedCategory) {
             return false;
@@ -333,7 +568,7 @@ function renderStats() {
     
     const countElem = document.getElementById('stat-total-count');
     if (countElem) {
-        if (filteredCount === accumulatedTotal || state.selectedCategory === 'all' && state.minImpact === 1 && state.selectedStage === 'all' && !state.searchQuery) {
+        if (filteredCount === accumulatedTotal || (state.selectedCategory === 'all' && state.minImpact === 1 && state.selectedStage === 'all' && !state.searchQuery && !state.onlySummarized)) {
             countElem.textContent = accumulatedTotal.toLocaleString();
         } else {
             countElem.innerHTML = `${filteredCount.toLocaleString()} <span style="font-size: 0.8rem; color: var(--text-muted); font-weight: normal;">/ ${accumulatedTotal.toLocaleString()}건 (누적)</span>`;
@@ -365,13 +600,15 @@ function formatDate(isoString) {
     }
 }
 
-// 아티클 목록 렌더링 (고정 30개 페이지네이션 및 경량 정적 SVG 최적화)
+// 아티클 목록 렌더링 (고정 30개 페이지네이션, 실시간 최신순 24시간 중복 그룹핑, 경량 정적 SVG)
 function renderArticles() {
     const container = document.getElementById('articles-container');
     if (!container) return;
 
     const filtered = getFilteredArticles();
-    const totalItems = filtered.length;
+    const articleGroups = groupDuplicateArticles(filtered);
+    const totalItems = articleGroups.length;
+    const hiddenDuplicatesCount = filtered.length - totalItems;
     const totalPages = Math.ceil(totalItems / state.pageSize) || 1;
 
     // 페이지 범위 유효성 보정
@@ -396,12 +633,15 @@ function renderArticles() {
     }
 
     const startIndex = (state.currentPage - 1) * state.pageSize;
-    const pageArticles = filtered.slice(startIndex, startIndex + state.pageSize);
+    const pageGroups = articleGroups.slice(startIndex, startIndex + state.pageSize);
+    const pageArticles = pageGroups.map(g => g.representative);
 
     // DOM 컨테이너 초기화
     container.innerHTML = '';
 
-    pageArticles.forEach(article => {
+    pageGroups.forEach(group => {
+        const article = group.representative;
+        const duplicates = group.duplicates || [];
         const card = document.createElement('div');
 
         // 카테고리 매칭 클래스 설정
@@ -432,6 +672,29 @@ function renderArticles() {
         } else if (article.tech_stage === 'Commercial') {
             stageClass = 'stage-comm';
             stageText = '상용화';
+        }
+
+        // 중복 기사가 있으면 대표 카드 하단에 [+ 유사 기사 N건 보기] 토글 영역 생성
+        let similarArticlesHTML = '';
+        if (duplicates.length > 0) {
+            const dupItemsHTML = duplicates.map(dup => {
+                const pubName = extractPublisherName(dup);
+                const hasImp = dup.investment_impact !== null && dup.investment_impact !== undefined && dup.investment_impact !== '';
+                const dupImpact = hasImp ? `Impact ${dup.investment_impact}` : 'Impact N/A';
+                return `
+                    <div class="similar-article-item">
+                        <div class="similar-article-meta">
+                            <span><span class="similar-article-source">${escapeHTML(pubName)}</span> · ${escapeHTML(formatDate(dup.published_at))}</span>
+                            <span class="similar-article-impact">${escapeHTML(dupImpact)}</span>
+                        </div>
+                        <a href="${escapeHTML(dup.source_url)}" target="_blank" rel="noopener noreferrer" class="similar-article-link">${escapeHTML(dup.title)}</a>
+                    </div>`;
+            }).join('');
+            similarArticlesHTML = `
+                <div class="similar-articles-section">
+                    <button type="button" class="similar-toggle-btn" aria-expanded="false">+ 유사 기사 ${duplicates.length}건 보기</button>
+                    <div class="similar-articles-list">${dupItemsHTML}</div>
+                </div>`;
         }
 
         // 카드 내부 아이콘: Lucide 전체 document 파싱 오버헤드를 원천 제거하기 위해 경량 인라인 SVG 적용
@@ -467,18 +730,34 @@ function renderArticles() {
                     ${tickersHTML}
                 </div>
             </div>
+            ${similarArticlesHTML}
         `;
+
+        // 유사 기사 토글 버튼 이벤트
+        if (duplicates.length > 0) {
+            const toggleBtn = card.querySelector('.similar-toggle-btn');
+            const listBox = card.querySelector('.similar-articles-list');
+            if (toggleBtn && listBox) {
+                toggleBtn.addEventListener('click', () => {
+                    const isOpen = listBox.classList.toggle('open');
+                    toggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                    toggleBtn.textContent = isOpen
+                        ? `- 유사 기사 ${duplicates.length}건 접기`
+                        : `+ 유사 기사 ${duplicates.length}건 보기`;
+                });
+            }
+        }
 
         container.appendChild(card);
     });
 
     // 페이지네이션 컨트롤 렌더링
-    renderPaginationControls(totalItems, totalPages);
+    renderPaginationControls(totalItems, totalPages, hiddenDuplicatesCount);
     updateDebugInfo(pageArticles, filtered);
 }
 
 // 고정 페이지네이션 컨트롤러 렌더링
-function renderPaginationControls(totalItems, totalPages) {
+function renderPaginationControls(totalItems, totalPages, hiddenDuplicatesCount = 0) {
     const controls = document.getElementById('pagination-controls');
     if (!controls) return;
 
@@ -498,7 +777,7 @@ function renderPaginationControls(totalItems, totalPages) {
             이전
         </button>
         <span class="pagination-info" aria-live="polite">
-            <strong>${state.currentPage}</strong> / ${totalPages} 페이지 <span style="font-size: 0.85rem; color: var(--text-muted);">(총 ${totalItems.toLocaleString()}건)</span>
+            <strong>${state.currentPage}</strong> / ${totalPages} 페이지 <span style="font-size: 0.85rem; color: var(--text-muted);">(총 ${totalItems.toLocaleString()}건${hiddenDuplicatesCount > 0 ? ` · 유사 중복 ${hiddenDuplicatesCount.toLocaleString()}건 접힘` : ''})</span>
         </span>
         <button id="btn-page-next" class="pagination-btn" ${isNextDisabled ? 'disabled aria-disabled="true"' : ''} title="다음 페이지">
             다음
