@@ -1,5 +1,5 @@
 window.techData = {
-  "last_updated": "2026-12-08 09:09:10",
+  "last_updated": "2026-12-09 09:10:32",
   "categories": [
     {
       "id": 1,
@@ -1804,6 +1804,19 @@ window.techData = {
       "key_tickers": [
         "T",
         "VZ"
+      ]
+    },
+    {
+      "id": 70444,
+      "category_id": 6,
+      "title": "삼성전자, 美 AI데이터센터 냉각사업 선두주자 '모덱서스' 19조원에 품는다 - 인더스트리뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TbGhIeUhaVmxNX2x2NEw2SHFVOWpET1o4ZnFmaU9LYmIwZkV5SzFDQ2dJQ2xvMnBQTUp4MjRVS2twMmEzdzRmbjRJQ0VrR1VDR1liazJSQ1U3eFI1NTRzdjJaSW5EUXJqdXhOa0licFpYdw?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:54:31 GMT",
+      "summary": "1. 삼성전자가 미국의 AI 데이터센터 냉각 사업 선두주자인 모덱서스를 19조 원에 인수할 계획이다.\n2. AI 데이터센터의 핵심 인프라인 고효율 냉각 기술 확보를 위한 대규모 전략적 투자이다.\n3. 글로벌 AI 데이터센터 시장에서 삼성전자의 인프라 및 쿨링 솔루션 경쟁력이 크게 강화될 전망이다.",
+      "tech_stage": "Commercial",
+      "investment_impact": 9,
+      "key_tickers": [
+        "005930"
       ]
     },
     {
@@ -12740,6 +12753,73 @@ window.techData = {
       "tech_stage": "Commercial",
       "investment_impact": 8,
       "key_tickers": []
+    },
+    {
+      "id": 70038,
+      "category_id": 1,
+      "title": "구글 아마존 반도체 자체개발 속도..주문형 57%까지 확대 [여의도 Pick!] - MTN 머니투데이방송",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QVzNoWHR0a2ZYbFJZdjlnMHd0MHQwVVRNQzVKWTAyU3dwLXNLVDhkaDU1Tm9fekJrNDRMOEluT1FvRVlZWUJReXA4SU1IVWwyeWlTVjFmOUkyNUJITHJ3?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:56:25 GMT",
+      "summary": "1. 구글과 아마존 등 빅테크 기업들이 자체 반도체 개발에 속도를 내고 있습니다.\n2. 주문형 반도체(ASIC 등)의 비중이 57%까지 확대될 전망입니다.\n3. 전통적인 범용 반도체 중심의 시장 구조 변화가 예상됩니다.",
+      "tech_stage": "Commercial",
+      "investment_impact": 8,
+      "key_tickers": [
+        "GOOGL",
+        "AMZN"
+      ]
+    },
+    {
+      "id": 70138,
+      "category_id": 3,
+      "title": "두산에너빌·DL이앤씨, 엑스에너지발 수혜 현실화...美 다우, 텍사스 SMR 투자 결정 검토 - 더구루",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVLThaSzIwTW5hRDV2WVF4UlZkZVlPbmpKSXBoQWlWbkVoQ1JjbEFBd0gtblpRMHJiNUpXTTdqRkszdXRRZHFGTWEwTThJRm9fc1NzbmZ1aVhSTXBVU3liRGQtSQ?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:34:12 GMT",
+      "summary": "1. 두산에너빌리티와 DL이앤씨가 미국 소형모듈원자로(SMR) 개발사인 엑스에너지로부터 수혜를 받을 가능성이 현실화되고 있음.\n2. 미국 화학기업 다우(Dow)가 텍사스주 SMR 투자 결정을 검토 중인 것으로 나타남.\n3. 글로벌 SMR 프로젝트 구체화에 따라 관련 국내 파트너 기업들의 실질적 수혜 기대감이 커지고 있음.",
+      "tech_stage": "Commercial",
+      "investment_impact": 8,
+      "key_tickers": [
+        "034020",
+        "37550"
+      ]
+    },
+    {
+      "id": 70126,
+      "category_id": 2,
+      "title": "'사용후 배터리' 민관 유통·재사용 체계 정비...16.4조 현장투자도 촉진 - 아시아경제",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01NjU2cmEzM3RITFlxd0VKLXpoQjRoVU0tcHo5el84dUNQQjh3eFVyRGMtY01yQk9QUzBMSl9kMGQweWdOakpnWlJ2alV5U09qbjFGVWlIWmRWcmUxU3E4Tg?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:29:18 GMT",
+      "summary": "1. 정부와 민간이 협력하여 사용후 배터리의 유통 및 재사용 체계를 정비함.\n2. 사용후 배터리 산업 활성화를 위해 16.4조 원 규모의 현장 투자를 촉진함.\n3. 관련 인프라 구축 및 규제 정비로 전기차 및 에너지저장장치(ESS) 연계 산업 성장이 기대됨.",
+      "tech_stage": "Commercial",
+      "investment_impact": 8,
+      "key_tickers": []
+    },
+    {
+      "id": 70125,
+      "category_id": 2,
+      "title": "수명 다한 전기차 배터리도 자원으로…'사용 후 배터리' 산업 육성 - 한국일보",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DSFphRDNtdHBuaG5jR0xHX0tvdmt6X1JfWTNLS3lJVHQ1dUlIUDdXNmlUQUNwRkdfckYyWlYtdzZLNWZVdmJ3ZXpsS1haUzZJR0hKZjZqUVJXck5McTB6REdZeDBnNThzNkZfZ0h30gFzQVVfeXFMTm8xcFFNVU5MMlQyUmlEaGR6WWFXTS13MFlJcDBoWXlqUU11Z1NXYm1XYkNVcW9EMHM5S2hXWlE3Y2lSTUE0QllHNnpGLWh4a3BWaVQzZzFHTnVxbDVzQzhlNHY0SVdldFd3MmZ6QklWckpFdw?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:00:00 GMT",
+      "summary": "1. 수명이 다한 전기차 배터리를 폐기하지 않고 자원으로 재활용하는 산업 육성 정책이 추진되고 있습니다.\n2. 전기차 보급 확대에 따라 급증하는 사용 후 배터리 시장은 새로운 친환경 미래 먹거리로 주목받고 있습니다.\n3. 핵심 광물 확보 및 순환경제 실현을 위한 제도적 기반 마련과 관련 인프라 투자가 가속화될 전망입니다.",
+      "tech_stage": "Commercial",
+      "investment_impact": 8,
+      "key_tickers": [
+        "051910",
+        "066970",
+        "247540"
+      ]
+    },
+    {
+      "id": 70184,
+      "category_id": 4,
+      "title": "[더벨]레이저쎌, 글로벌 톱 광모듈 OSAT에 CPO 전용 장비 공급 - 머니투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UeTBkRWw0X1JTeTZEa3NiRU5GOW1STVRoVXlNZnFwRDlwdVRiRS1lMXdROXF4TmdSN2Q1ZTA2U0M0U0JyVV9wX0NaeXEtTkpkQkgzSmxES3phRzFlNDRoUkE0cDIySHY10gFuQVVfeXFMT21GSW9zQVhlc2JJSnhCN3JUX2llSFR4TUtJZUd5QXNjTllrZU1zdGFjcTBPMm9Jb2NTMDg2N2d0NmVkUFJkQmNEQmh1aDByZzI1WUpMd2xqeTd2WUlnWnRFSmY4TEVIN0Jld2hXMlE?oc=5",
+      "published_at": "Tue, 08 Dec 2026 16:24:35 GMT",
+      "summary": "1. 레이저쎌이 글로벌 최상위권 광모듈 OSAT(외주반도체패키징테스트) 기업에 CPO(Co-Packaged Optics) 전용 장비를 공급함.\n2. AI 시대 데이터센터 고도화에 따라 차세대 광통신 기술인 CPO 분야에서 실질적인 장비 레퍼런스를 확보함.\n3. 광모듈 및 패키징 공정에서의 기술 경쟁력을 입증하며 글로벌 시장 진입을 본격화함.",
+      "tech_stage": "Commercial",
+      "investment_impact": 8,
+      "key_tickers": [
+        "364280"
+      ]
     },
     {
       "id": 32668,
@@ -30110,6 +30190,19 @@ window.techData = {
       ]
     },
     {
+      "id": 70479,
+      "category_id": 6,
+      "title": "삼성전자, 美 모덱서스 인수로 AI 데이터센터 공조 경쟁력 강화 - 테크월드",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mSEZMRTAyakVmQVVmV3BCUG5RZ0Q4VjNQN2pyNnBfZ3pLMUJzbTlEZnNEbEhzTjJrMWVNbHp0czd3clZVeGcxclZKN1p0SF80RER0UGlQQVhVUU5zb3luZnBHTWhaX3F6?oc=5",
+      "published_at": "Wed, 09 Dec 2026 00:00:00 GMT",
+      "summary": "1. 삼성전자가 미국의 모덱서스를 인수하여 AI 데이터센터 공조(HVAC) 경쟁력을 강화함.\n2. AI 데이터센터의 전력 소비 증가에 따른 발열 관리 및 냉각 시스템 수요에 대응.\n3. 인수를 통한 공조 기술 확보로 데이터센터 솔루션 포트폴리오 다각화 추진.",
+      "tech_stage": "Commercial",
+      "investment_impact": 7,
+      "key_tickers": [
+        "005930"
+      ]
+    },
+    {
       "id": 34018,
       "category_id": 3,
       "title": "효성중공업, 국내 최초 2GW급 HVDC 성능검증 설비 구축 - 핀포인트뉴스",
@@ -31027,6 +31120,115 @@ window.techData = {
       "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNa1RjVjRQUkl5Tkkyb0t2dHVpYkVSUkFpeWhkbzJlaVduTEJiekJqSklWaTZVSnhWOEVCV2hIeUJ5RkpvcUpuaU5NbDdQMml6RG5zZ0p0c0g2dEtyN0JhWGxRLWQ0bHo4LVBxbEhoWFRTcVdEaWM3aGJEcU01S2tVSVZwa0NrMTV1cjd1Z3BOM3pQUFFqMmJTdF9odElsdS1hVXVNQjZ3aWNfX1M2c2dYZ3hhVk9uOVYwZFZkdl9ZVy1FVnhxUzB5emh3VllvVmp6N3hpVFA4N0dpczg?oc=5",
       "published_at": "Tue, 10 Nov 2026 17:01:03 GMT",
       "summary": "1. 2035년까지 공랭식 냉각 팬 시장의 지속적인 성장이 전망됩니다.\n2. 데이터센터 냉각 수요 증가가 시장 성장의 핵심 동력 중 하나입니다.\n3. 산업 환기 분야의 수요 또한 시장 성장을 견인하는 주요 요인으로 작용합니다.",
+      "tech_stage": "Commercial",
+      "investment_impact": 7,
+      "key_tickers": []
+    },
+    {
+      "id": 70223,
+      "category_id": 5,
+      "title": "SKT, 로봇의 두뇌가 되는 6G 통신망 공개…피지컬 AI 시대 앞당긴다 - 리드경제",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VeTFmMFJyVlNsTXRLOEdVQzBGa3lQV3FhOC1IQnZvT3daRG91YXl6d3UzZlNPZjB0MmRBcFczTXlNNGt4SUo3X2lBZ3p3QzNLaWtPbnhIUm5FTGNzS3pjbWFOeDcwYXVFUVpWRng0eEE?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:59:10 GMT",
+      "summary": "1. SKT가 로봇의 두뇌 역할을 수행하는 6G 통신망 기술을 공개함.\n2. 초고속·초저지연 통신을 통해 피지컬 AI 시대를 앞당길 것으로 기대됨.\n3. 차세대 통신 인프라와 AI 로보틱스 간의 융합 가속화 전망.",
+      "tech_stage": "Pilot",
+      "investment_impact": 7,
+      "key_tickers": [
+        "017670"
+      ]
+    },
+    {
+      "id": 70688,
+      "category_id": 9,
+      "title": "AI가 발견한 취약점은 '타원곡선 암호'…양자컴퓨터 없이도 공격 가능성 - AI타임스",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vNTVZd2c0ZmN5YW14RnB5TWhlb3dKbW5xeVFDOTdBSlNRYmNmZE9qVW4yOTdBajdMbE5hcUVaRUxOMnJBWERRMkdyZkplcHk3YjJiUVcxQ09hWjBrcWdYZzFRZXJtN003U0E?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:52:47 GMT",
+      "summary": "1. AI를 활용해 양자컴퓨터 없이도 타원곡선 암호의 취약점을 공격할 수 있는 가능성이 발견됨.\n2. 기존 암호 체계의 보안성에 대한 근본적인 재검토와 함께 새로운 보안 프로토콜 도입의 필요성이 대두됨.\n3. 사이버 보안 및 AI 기반 위협 분석 관련 산업 전반에 걸쳐 리스크 관리와 투자 재조정이 요구됨.",
+      "tech_stage": "Laboratory",
+      "investment_impact": 7,
+      "key_tickers": []
+    },
+    {
+      "id": 70072,
+      "category_id": 1,
+      "title": "티로보틱스, 반도체 전용 자율주행로봇 국내외 성능 검증 완료…中 로봇 대체 겨냥 美 현지 생산 논의 By FinancialPost - Investing.com 한국어",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IRGFIQXVGQm1LYkdJQ1V4OW9ZSGVRX1VjUmRKc0hLWXl0U2U4UndVUnlPM3ZHUlpjVDlEMnY4VmNnbElyTk8tRDBodlpxUHd4VnZ4dDhYbWJjN0NHclJIa21pallCWVU1QmI4VFV1ZTI?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:52:00 GMT",
+      "summary": "1. 티로보틱스가 반도체 전용 자율주행로봇의 국내외 성능 검증을 완료함.\n2. 중국산 로봇을 대체하기 위한 목적으로 미국 현지 생산 논의가 진행 중임.\n3. 글로벌 시장 진출 및 공급망 다변화 가능성이 높아짐.",
+      "tech_stage": "Commercial",
+      "investment_impact": 7,
+      "key_tickers": [
+        "363280"
+      ]
+    },
+    {
+      "id": 70692,
+      "category_id": 9,
+      "title": "5대 은행, 양자내성암호 도입 준비…내년 시범 적용 - 서울경제TV",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iRklZN0pzWWdyUVBONXpIa3kzMTBwUjEwU3ZuT1REbDB5ZGlBdEtJWWNKRlBrM2s0QXVMbFBDTDhCblloWFlyZkRnWGE1N3NvYTNTWnhDQmdjZWdUVENkS3d6Z0M?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:51:39 GMT",
+      "summary": "1. 국내 5대 은행이 양자컴퓨팅의 위협에 대비해 양자내성암호(PQC) 도입을 본격적으로 준비하고 있습니다.\n2. 내년에 양자내성암호 시스템을 실제 금융 서비스에 시범 적용할 계획입니다.\n3. 금융 보안 분야를 시작으로 양자내성암호 기술의 상용화 및 적용 범위가 확대될 전망입니다.",
+      "tech_stage": "Pilot",
+      "investment_impact": 7,
+      "key_tickers": []
+    },
+    {
+      "id": 70415,
+      "category_id": 5,
+      "title": "\"中 공습에 안보 뚫려\" 현대차 보스턴다이내믹스, 美 의회서 '국가 로봇 전략' 강력 촉구 - 더구루",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4ySmdfUVhzTktzMDhmQ1pHa0R4Tjk3NWdNMmZXV1IxWHowZmVad3RRX2hXODlLRmRJeGNGajMxeDFOYlNHLU9Mci1sSjJtSEZkQjRMM0FTUWE3dWxSYm9EQ0JESQ?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:50:19 GMT",
+      "summary": "1. 현대차 산하 보스턴다이내믹스가 美 의회 청문회에서 중국의 공세에 대응하기 위한 '국가 로봇 전략' 수립을 강력 촉구함.\n2. 로봇 산업이 단순 기술 경쟁을 넘어 국가 안보 및 공급망 안위와 직결되는 핵심 전략 자산임을 강조함.\n3. 향후 미국 정부 차원의 로봇 산업 육성 정책 및 규제 변화에 따라 현대차의 로봇 사업 전략과 밸류체인에 중대한 영향이 예상됨.",
+      "tech_stage": "Commercial",
+      "investment_impact": 7,
+      "key_tickers": [
+        "005380"
+      ]
+    },
+    {
+      "id": 70701,
+      "category_id": 9,
+      "title": "쿠블리, 시리즈 A 투자 1억4000만 유로 확보…실리콘 양자컴퓨터 상용화 가속 - 양자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VdnVjc3IwS2lqbXRzblp6NjJEN1ZLanRKcnNGdVRVOHVPU3RodExRYnVyM0d4WVFONVU0aTM1RFJIQ0ZpUnlhaHk4VmJGc1REMUZmSWxydGI0bGo3aFdNVDZVQ29OQlc1WWY1ZTVISQ?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:50:00 GMT",
+      "summary": "1. 유럽의 양자컴퓨팅 스타트업 쿠블리가 시리즈 A 라운드에서 1억 4000만 유로의 대규모 투자를 유치함.\n2. 이번 자금 조달을 통해 기존 반도체 제조 공정을 활용하는 실리콘 양자컴퓨터의 상용화 속도가 가속화될 전망임.\n3. 양자컴퓨터 하드웨어 분야의 기술 성숙도 제고와 함께 관련 산업 생태계 투자가 활성화되는 계기가 됨.",
+      "tech_stage": "Pilot",
+      "investment_impact": 7,
+      "key_tickers": []
+    },
+    {
+      "id": 70643,
+      "category_id": 8,
+      "title": "우주 데이터센터 수혜주 부각…KB자산운용, ETF에 스페이스X 30.4% 편입 - 글로벌이코노믹",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUFowbFBQcWc3UU5VdkdZZ19zTWQzbm9yaWpJaV9xZHN0S3JGY2VLMk01NUhVYzJlY1hUeG42QmQ4Z29hcDc3TnQ2bGdKVk1pWlVTelFoVE5Ucm9zRUhUREZIOC1oSHJvY0d3NXNjdTFIVU42NlRwbWlsY0VIUFdEdkFxNHQ?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:48:19 GMT",
+      "summary": "1. 우주 데이터센터 관련 수혜주가 부각되는 가운데 KB자산운용이 관련 ETF에 스페이스X를 30.4% 편입함.\n2. 우주 공간의 인프라 및 위성 통신 기술과 데이터센터의 결합이 투자 시장의 주목을 받고 있음.\n3. 주요 자산운용사의 대규모 편입을 통해 우주 항공 및 첨단 데이터센터 테마의 자금 유입이 가속화될 전망임.",
+      "tech_stage": "Commercial",
+      "investment_impact": 7,
+      "key_tickers": [
+        "SPACE_X"
+      ]
+    },
+    {
+      "id": 70031,
+      "category_id": 1,
+      "title": "[모닝 리포트] \"저스템, HBM 수율 개선 수요 증가…내년 영업익 360억원 전망\" - 뉴스핌",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYazc4YUJEVVhOQ2FtSGRZcktTUXB6Y2FBUmV1ZlJHS2xTbWNyWlB1aE5KUXh0VmJ5d3dlNWhUUHZNaURHVW9UaVpzbWRQNmRUN1NrM1hBQnVvcXhE?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:38:00 GMT",
+      "summary": "1. 저스템은 HBM 수율 개선 수요 증가로 인해 수혜를 입을 것으로 전망됨.\n2. 내년 영업이익이 360억원에 이를 것으로 예상되는 등 실적 성장이 기대됨.\n3. 관련 증권사 모닝 리포트를 통해 시장의 긍정적인 평가를 받고 있음.",
+      "tech_stage": "Commercial",
+      "investment_impact": 7,
+      "key_tickers": [
+        "저스템"
+      ]
+    },
+    {
+      "id": 70148,
+      "category_id": 3,
+      "title": "프랑스, 차세대 원전 ‘EPR2’ 8기 추가 건설 추진…마르쿨에 고속중성자로 구축 - https://www.2news.co.kr/",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6NzVuazBJYXB3YURKYi1CWjFSekJmYkNZY25HbzNNc0tiejJUWmFUdnFScWNOSS0tNmhQaHRmSnFvbXIzWURwRnNyS01SczlwY3R4aW1UTHo2RFMyMHBwTFBiV3RVYkxu?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:29:41 GMT",
+      "summary": "1. 프랑스 정부가 차세대 원전 'EPR2' 8기를 추가로 건설하는 방안을 추진.\n2. 마르쿨 지역에 고속중성자로를 구축하여 차세대 원자력 기술 확보 도모.\n3. 유럽 내 원자력 발전 확대 및 관련 인프라 투자 가속화 시사.",
       "tech_stage": "Commercial",
       "investment_impact": 7,
       "key_tickers": []
@@ -48546,6 +48748,76 @@ window.techData = {
       "key_tickers": []
     },
     {
+      "id": 70111,
+      "category_id": 2,
+      "title": "“전고체·피지컬 AI로 캐즘 위기 정면 돌파… 충북도, 이차전지 특화단지 성과보고회 개최” - 타임뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sWms5Y0h4S1BrR0hBd3hZWFdXaVZ3X0kzOWgwNXk0a1FHd3Vmd3c2MUpXbERTZFExRkZlSUdCZWhsWEtXdWNDNlotMmtETVV0bzhQYw?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:54:55 GMT",
+      "summary": "1. 충북도는 전고체 배터리와 피지컬 AI 기술을 활용하여 이차전지 산업의 캐즘(Chasm) 위기를 정면 돌파하겠다는 전략을 발표했습니다.\n2. 이차전지 특화단지 성과보고회를 개최하여 지역 중심의 기술 혁신과 차세대 배터리 상용화 기반을 점검했습니다.\n3. 차세대 유망 기술인 전고체 배터리 적용과 AI 융합을 통해 미래 경쟁력 선점을 도모하고 있습니다.",
+      "tech_stage": "Pilot",
+      "investment_impact": 6,
+      "key_tickers": []
+    },
+    {
+      "id": 70636,
+      "category_id": 8,
+      "title": "KB운용, 우주 데이터센터 주목…'RISE 미국우주위성통신 ETF' 제시 - 아시아경제",
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBScFNGSnlsQ0dtUXAwbXFyWHJrRnZhS1o1bnNMTzU0MEVBQTFvRDVWaXh4YTJVWGhTWS15V2VOZzJ1d2Rlb3dlOXZ0U0VHMU83R3RjYk1Wa1VpR3NjVUhCTU5n?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:54:23 GMT",
+      "summary": "1. KB운용은 지상 데이터센터의 전력 부족 및 냉각 한계를 극복할 대안으로 '우주 데이터센터'를 주목함.\n2. 우주 공간의 태양광 발전 활용 및 자연 냉각(진공 환경) 가능성에 따른 패러다임 변화 기대.\n3. 관련 투자 대안으로 'RISE 미국우주위성통신 ETF'를 제시하며 우주 인프라 산업에 대한 관심 촉구.",
+      "tech_stage": "Pilot",
+      "investment_impact": 6,
+      "key_tickers": []
+    },
+    {
+      "id": 70438,
+      "category_id": 6,
+      "title": "한온시스템, 차세대 전기차 열관리 기술 공개…통합 설계 경쟁력 강화 - 이투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pTy1MdWZHZ3Z6U0ZieURKUGdoSm1zdkJJMzZTRzY1QTYtS2N6cER5YjhZRXFjUHZFU01oYjRSQ2UzUmtWNXF3TlJYSUFyV1BxMm9CQVFRTm9jd2xNUm9HOHprdDZSeHdLc21zTUZB?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:54:00 GMT",
+      "summary": "1. 한온시스템이 차세대 전기차 열관리 기술을 공개하며 통합 설계 경쟁력을 강화했습니다.\n2. 전기차 효율성 향상과 주행거리 연장에 기여하는 핵심 열관리 시스템의 기술 고도화를 추진합니다.\n3. 완성차 업계의 전동화 전환 가속화에 맞춰 열관리 부품의 모듈화 및 통합 솔루션을 제공합니다.",
+      "tech_stage": "Commercial",
+      "investment_impact": 6,
+      "key_tickers": [
+        "018880"
+      ]
+    },
+    {
+      "id": 70639,
+      "category_id": 8,
+      "title": "우주 데이터센터 시대 열린다…KB운용, 미국우주위성통신 ETF 주목 - 이투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QUkdVR18xemNXQnlvV01Ga1hSSjBtbl9YTzZmb1hIRF8xMFViV005eTlQbEVHMjlWQkkySlpRaGxCQ3FTajl3czllVjQ5a00wWDFPZQ?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:34:00 GMT",
+      "summary": "1. 우주 데이터센터 시대의 도래에 따른 관련 기술 및 인프라 투자 관심 증대\n2. KB자산운용의 미국우주위성통신 ETF 주목을 통한 우주·위성 통신 섹터 부각\n3. 우주 기반 통신 및 데이터 처리 인프라 관련 기업들의 시장 확대 가능성",
+      "tech_stage": "Commercial",
+      "investment_impact": 6,
+      "key_tickers": []
+    },
+    {
+      "id": 70520,
+      "category_id": 7,
+      "title": "가스배관망 안전관리 AI 접목…가스기술공사, 국산 NPU 전면 도입 - 에너지타임즈",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnckhBX0RSZVVhUGhxOHdyXzFJSTVQSGhiYjVvRVFRa2VuSENZc2loeTZQNXYxMW04MThJVjNWOEFXYmZPV3VGWk56UWdlaXRxYW0yRGpFRHE3bnZQUW5EbFhwbmctS2cxQ1IzRA?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:19:00 GMT",
+      "summary": "1. 한국가스기술공사가 가스배관망 안전관리에 인공지능(AI) 기술을 전면 접목.\n2. 외산 칩 의존도를 낮추기 위해 국산 NPU(신경망 처리 장치)를 전면 도입함.\n3. 공공 인프라 분야에서 국산 AI 반도체의 실증 및 상용화 사례 확대.",
+      "tech_stage": "Commercial",
+      "investment_impact": 6,
+      "key_tickers": []
+    },
+    {
+      "id": 70198,
+      "category_id": 4,
+      "title": "중국 L&K, 싱가포르 UMC 증설 7천억 수주 - 데일리바이트",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcUZPc3RreVRlaEIxWk9QN1FRek5rdnMtd1N1WjljTHNnYmtTc1VPU1hKd0F0SEMxU2V1TUZJQzNBNlNCdUdpdXdKVldjWnZiajM3Y2g1WXlQaGJfZjhhMkV3ZlRkR1ZOWjZuNENXVWtiSjJOUjU2V2hFanRCZFhHSnZjQV96czVkUDJwWXJuZXpZdw?oc=5",
+      "published_at": "Tue, 08 Dec 2026 16:00:55 GMT",
+      "summary": "1. 중국 L&K가 싱가포르 UMC의 반도체 공장 증설 프로젝트와 관련하여 약 7천억 원 규모의 수주를 확보함.\n2. 파운드리 업체의 설비 투자(CAPEX) 및 증설 움직임이 관련 장비/설비 공급업체에 직접적인 수혜로 작용함을 시사함.\n3. 반도체 공급망 내 특정 기업의 대규모 수주 계약으로 관련 섹터 내 실적 가시성이 높아짐.",
+      "tech_stage": "Commercial",
+      "investment_impact": 6,
+      "key_tickers": [
+        "UMC"
+      ]
+    },
+    {
       "id": 69702,
       "category_id": 5,
       "title": "연세대학교 의료원, 의료 특화 AI 도입…중입자·로봇수술 혁신 선도 - 한국경제",
@@ -57480,6 +57752,28 @@ window.techData = {
       "key_tickers": []
     },
     {
+      "id": 70234,
+      "category_id": 5,
+      "title": "아우토크립트, 자동차 사이버보안 기술을 로봇에...\"신규 성장동력 확보 추진\" - 팍스경제TV",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVUEpFbVZQeDVrbnlWLWxrMm9oTlZQNmVROWEwdW9QemZKQzNXU0V3eFQwNGFYbTUzeUVwZlJWeENEYjlOQ1pqeWZXR2VWZGs3TUV0UUZ2NXdGQVJGX21qOWJqeEVyUVk?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:52:45 GMT",
+      "summary": "1. 자동차 사이버보안 전문 기업 아우토크립트가 기존 차량 보안 기술을 로봇 산업으로 확장하여 신규 성장동력을 확보하겠다고 발표함.\n2. 자율주행 기술과 물리적 이동성을 공유하는 로봇 분야에 보안 솔루션을 적용함으로써 새로운 시장 진출을 모색함.\n3. 피지컬 AI 및 로보틱스 산업의 보안 중요성이 대두되는 시점에서 관련 기술의 응용 범위를 넓히는 행보를 보임.",
+      "tech_stage": "Commercial",
+      "investment_impact": 5,
+      "key_tickers": []
+    },
+    {
+      "id": 70186,
+      "category_id": 4,
+      "title": "기술 못 따라가는 태양광 규제…중기 옴부즈만, 인증·설치 기준 개선 추진 - 서울경제TV",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MemsydU44TUdyMHlheTludFAzYS1sMHU3d25KRG5wOHRHM1ZyRlBjeXpsa29VNXo0UThBWERpalBPcGp4RTFkR05FVzlyMUtuanRaclp1cjRHMGQ0R2VFQzVCcDY?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:48:08 GMT",
+      "summary": "1. 중기 옴부즈만이 태양광 발전 분야의 기술 발전 속도를 따라가지 못하는 규제 개선을 추진함.\n2. 주요 개선 과제로 태양광 설비의 인증 및 설치 기준 합리화가 포함됨.\n3. 규제 완화를 통해 관련 태양광 산업의 보급 확대와 시장 활성화가 기대됨.",
+      "tech_stage": "Commercial",
+      "investment_impact": 5,
+      "key_tickers": []
+    },
+    {
       "id": 50997,
       "category_id": 3,
       "title": "카자흐스탄, 원자력 훈련용 소형 모듈형 원자로 시뮬레이터 개소 - 에너지안전신문",
@@ -64817,6 +65111,39 @@ window.techData = {
       "published_at": "Tue, 10 Nov 2026 23:12:08 GMT",
       "summary": "1. 대전시가 양자컴퓨팅 분야의 핵심 구성 요소인 소부장(소재, 부품, 장비) 산업 발전을 위한 네트워킹 포럼을 개최했습니다.\n2. 이 포럼은 양자컴퓨팅 소부장 분야의 관계자들이 모여 정보를 교류하고 협력을 모색하는 장을 제공합니다.\n3. 이는 양자컴퓨팅 기술 생태계 조성 및 관련 산업 역량 강화를 위한 대전시의 지역적 노력을 보여줍니다.",
       "tech_stage": "Laboratory",
+      "investment_impact": 4,
+      "key_tickers": []
+    },
+    {
+      "id": 70581,
+      "category_id": 7,
+      "title": "용인특례시, 국산 신경망처리장치 기반 인공지능 화재감지기 시험 - 매일일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EVmc4SWFRWTF1WmxqbmwyaXBIbVlCNjBFQ3dMU243YTlpbDUzaV9ZRGlGLUNVM09ub190TUQtbFFZYmpvR2hjUXQxWDRselZYd3VjQXY4Mm85ZVZKSTN6LXBjNjY?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:29:42 GMT",
+      "summary": "1. 용인특례시가 국산 신경망처리장치(NPU)를 기반으로 한 인공지능 화재감지기 시험을 진행함.\n2. 국산 AI 반도체(NPU)의 공공 안전 분야 실증 및 적용 가능성을 타진하는 단계임.\n3. 화재 감지 시스템과 지능형 반도체 기술의 융합을 통한 스마트시티 인프라 개선 효과가 기대됨.",
+      "tech_stage": "Pilot",
+      "investment_impact": 4,
+      "key_tickers": []
+    },
+    {
+      "id": 70586,
+      "category_id": 7,
+      "title": "용인시, 전통시장 화재 AI로 잡는다…국산 반도체 기반 화재감지기 실증 - 데일리엔뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55VE1qekV2TmdMNE54YTJ1TmFMbjhTQWFETTdyZVQ0cmdUR1NQanY5YmNjQURFZi1jVm9LbDY5SFRpZklKLWVrNVh5ZzhTZjRCbWJhdi13bTI2UQ?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:16:15 GMT",
+      "summary": "1. 용인시는 국산 반도체 기반의 AI 화재감지기를 전통시장에 도입하여 화재 예방 시스템을 실증함.\n2. AI 기술과 국산 반도체 융합을 통해 재난 안전 관리의 정확도와 효율성 향상 도모.\n3. 전통시장 등 공공 및 상업 시설을 중심으로 국산 AI 반도체 활용 영역 확대 기대.",
+      "tech_stage": "Pilot",
+      "investment_impact": 4,
+      "key_tickers": []
+    },
+    {
+      "id": 70135,
+      "category_id": 3,
+      "title": "부산, 원전기업 지원·SMR 동향 공유…산업 기반 논의 - 서울경제",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82dFRKczBhTWhXLTY1YTRQY2U1NmdyaXd5US1GeTBKZFNYNUZtOXZtc0JDWFg1X3pzbDl6V1p3ZW5Za3lEekRjRzhRUEN5cVhGcVHSAVNBVV95cUxONDNlWGpUY2hTYUp0bUJIWW5NUVl5S2RJZ3EwcUlpc0ZVYVpVQXNkS1l2WVVveWFndENXak1XRmhxZXg4VDk4amhPWHd6OUQwUUJObw?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:10:23 GMT",
+      "summary": "1. 부산시가 지역 원전 기업 지원 방안을 모색하고 소형모듈원자로(SMR) 동향을 공유함.\n2. 원전 산업 생태계 강화 및 미래 차세대 원전 기반 구축을 위한 논의가 진행됨.\n3. 지역 차원의 원자력 및 SMR 관련 산업 기반 조성과 기업 경쟁력 제고를 도모함.",
+      "tech_stage": "Pilot",
       "investment_impact": 4,
       "key_tickers": []
     },
@@ -77386,330 +77713,330 @@ window.techData = {
       ]
     },
     {
-      "id": 69850,
-      "category_id": 7,
-      "title": "▒종합 경제정보 미디어 - 이데일리IR▒ - ir.edaily.co.kr",
-      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZWjB2T1F2MEpsWkh0OVV1SEdTS3ZCekt3NmNCT1Y4Z1dGQnY1Ti01STFGVHNsa19uXzh0aUtiNGJubHJ2dEoxekRpekpYWHNEUzZiem5nUGxUMTR6SGM2U3BVYw?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:58:10 GMT",
+      "id": 70445,
+      "category_id": 6,
+      "title": "삼성전자, 美 데이터센터 냉각업체 '모덱서스' 145억 달러에 인수 - 팍스경제TV",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wbEtlSF9nYXZFU0FJRXNoaUExakEtLUY2bEJqaTE4ZW1MU01pcF9YQWI4eW9MVnJfeUJLbFZleDZubkZjZXB5TzlGZlJ2aElLektEbGtTakFPN0VaUUs5bE1iQXNIaVU?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:53:09 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 69843,
-      "category_id": 7,
-      "title": "SKT, 국산 NPU 서버 40대 도입… AI 추론 인프라 효율 높인다 - Korea IT Times",
-      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9EZjJPbDNzWkl5OFlkOXZPT3N1bkVBVjFpdlpfRWIySkVMTWlnR0NOaENIdFlfM0xLNG85Y0lQWlpmOVZnN1FNTER6VnVpTDhUbGJBd09sa3FkX0JuZHNURkJ1YkVIY04zZ0ljZEd3OA?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:55:37 GMT",
+      "id": 70485,
+      "category_id": 6,
+      "title": "[M&A] 삼성전자, 美 데이터센터 냉각업체 ’모덱서스’ 19조원에 전격 인수 By FinancialPost - Investing.com 한국어",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tc1FzTnFsWHFBQlY2dXVucURuMjdsLS1IM0xwS09kbVBjcU5NMFdsN183X3J1ak14b0N5VDJ0Uy1pTzM3dE9ldnlRTzB2TVBpSjc5WTk3NXUyaVVmT0E3NExYak1WaWtLQkgybDRlbkQ?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:52:00 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 69848,
-      "category_id": 7,
-      "title": "SKT, 국산 AI 반도체 서버 40대 도입…처리량 8배·전력 효율 4.5배 향상 - 리드경제",
-      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UY0pjaUZMZFNKVGV0aTVCTWFrYjJoWVJNajhnVWNadlFZYk8xN2ZOTUl4T1BPODRGVnVGMV9IZ3piSnlXYUdpRDh2NktXY1FacjRaanFqZlVjUzB4eDBTMVFrbTVObi1kVExGcEhIOTY?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:55:35 GMT",
+      "id": 70453,
+      "category_id": 6,
+      "title": "[종합] 삼성, 데이터센터 인프라에 집중 투자…19조 쏟아 냉각기업 인수 - 뉴스핌",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HTWZOa2lkMkhvcHRQSHhrVERBakNsQTBwZE1yMHJOOF9VbHU1bGpEaHJQXzFQMHFFb3pkYkVuM3BjQ3d5UnZzWlBPM25scndjQVlFZFdLZEVHT0xN?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:52:00 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 69840,
-      "category_id": 7,
-      "title": "SKT, 리벨리온 NPU 탑재 AI 추론 서버 40대 도입 - 아주경제",
-      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xY19POG1WUjhncXF0b29wMHRoNmpMVE5VWEgxUlJiX1RQNG5jOXA4bHlyXzBvZ1VGaGozRGo5N3pXQ0xtekFmbEd2UTdsRTBaMnlidXRZNDJEd9IBWEFVX3lxTE1CRjc3eGp2WWFWY1d4TmhBbFNGY2t3S24wZ0dlcnRrODdDZDVvRV9BRTByUk10TTVSUFMxeDROcy1ZbU54OVNlQ1NOajFpXzZjM1Jxc1JPaDI?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:52:18 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 69601,
+      "id": 70232,
       "category_id": 5,
-      "title": "하이로보틱스, ‘하이픽 클라임’ 전 세계 계약 로봇 2만 대 돌파 - 물류신문",
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NZEt6MC1VeU1PWHVYREo5Y3AzTUx2WHhFODVDU2hJaUsycDIxNmFFaEdZUVBCLU5xN0F5ZmZXelJaa1lMM1IzNzJfbWduQ2J4dzJMV0gzMDg3ZWo0aTAzMHJNZFNQanR4eGh3?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:48:43 GMT",
+      "title": "[리포트 브리핑]전진건설로봇, '콥데이 後記: 국내, 북미 회복 및 호주 성장 기대' 목표가 48,000원 - 유진투자증권 - 뉴스핌",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BLURmc0p1ZmFkVVZ3Z2g5eVNzd2ZoR20xQk9aRjhBa1pPRk9ydkd5S25SenpLT2M5RFRsUjhVNnV0MEVqdmNFUmFHbVhhZkV2VVBkazVLa3BvdlNp?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:49:00 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 69834,
-      "category_id": 7,
-      "title": "SKT, 국산 NPU ‘리벨서버’ 도입 - SK텔레콤 뉴스룸",
-      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1EaXNTYUZaOHhiQk5sOXF6NzhDMDZEWjRVcURPZ1R5TDdhVFBrdDhSanNsY09pVXBzTGlrNi05UzlsRTA4TjFNLQ?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:48:20 GMT",
+      "id": 70498,
+      "category_id": 6,
+      "title": "삼성, 美 냉각 업체 '모덱서스' 19조에 품었다…\"미래 성장 동력\" - 더팩트",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrVFFvNkpIYktpeUQxOGg5OXprTVlTWFN1YXlWcVlMY0RvdDVKaXZ1YUtJYV9hN1E0SUx1dkUya2Q0RWZUMXB3MmI4QVJJNlBrT1lkTzg3c2x1d9IBVEFVX3lxTE5mNVJ1MGtTR3JmdnRDTGxIZ1AxTkpsU3JvQzRCWFZUSmJYX1FjaGVsajl2N3dMTUtCTmpyUDAtcHYzUFdYZnV2enZ3eldRRDRfWWJoOQ?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:45:33 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 69599,
+      "id": 70458,
+      "category_id": 6,
+      "title": "삼성전자, 美 데이터센터 냉각업체 19조원에 인수...역대 최대 M&A - M이코노미뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uXzRabmdheXlBdWpPeVJfRmw1WTRlRHFkQ0RMUWRWZnRnQXpGajhoeU9JSkVuRW1URmd2X2ptYnZhVVdTTkJSbUlFMzd5ejBmRW8ybmZmZHhKdVNjblY2YW1IVEFvazg?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:45:32 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 70225,
       "category_id": 5,
-      "title": "로봇수술 1만례 기념 심포지엄 개최 - 병원신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UY2F2YVJrbjdzeWxvaXRueUtDbGFHbnZSc2FFVVhsNWJJRVdtWi1Ua0t1ZF9DVlFNSTVjWENlWmR1MVAxbUtUY2dCRUVjM29Ub0VkV2IyOXIwbGJSejg0emVUN1FHU3BqMGc?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:40:49 GMT",
+      "title": "“어릴 적 그 로봇, 우리가 다시 세운다”…팬들이 직접 꾸린 ‘캉타우’ 전시 - 문화일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5GVEViRTJJUTB3QnhrSEVlSkFrMDZVeXZYMGpJcEJKRkNhN3Y3TDRvQXZpNnc3bFZqc2NLSWpOZDlmckV3b1ZpdmlEUmo5ZUdh?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:45:26 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 69844,
-      "category_id": 7,
-      "title": "SKT, 국산 NPU 서버 40대 도입…AI 서비스 적용 확대 - PRESS9",
-      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IdVJkTC1OZnk2d1hKSU1reEItQ2NwZGJZMi0zNWFfUy1PWVdpNmgzUEc0cmFlbElXSlBxR2ZwbVlBa2JBUnEyZkhjLUx5WEd4cjNiQjk0dDc4cTJXMlhYTjJOQXc?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:39:59 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 69838,
-      "category_id": 7,
-      "title": "국산 NPU, 추론 현장 투입 확대..SKT, ‘리벨서버’ 40대 도입 - 한국정경신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjZ1B2bk1PVlYzd193Y2c5YU1uVlJJQTNYYmRNU2JsZWR4bnFNc0hMMkFPc0VwUUdtdlVIYURISzFxcTllQUFRU2xCN0RaUmFHNHc?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:38:39 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 69656,
+      "id": 70269,
       "category_id": 5,
-      "title": "다올證 \"현대위아, 열관리·로봇 사업 성장 본격화…목표가↑\" - 뉴시스",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kV3FnQm9LRVlzV1lSSWoybFkzaXo4ek9aakRnYWdHbEt1LXRlZTBQYXVYWFo3LU9KMEQzZkdVNnRXSFcwOWRpYWRCbTZSWXVjOGgwUmoycGI1N1JRemlBag?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:37:10 GMT",
+      "title": "아우토크립트-로비고스, 로봇·모빌리티 사이버보안 체계 구축 위해 ‘맞손’ - 파이낸셜포스트",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xTmFkOERrZFY3cU9CQXJ5RmlJeEJES0NzNWRURHBsaXVhb3gwclVfM1U1UllGVy1WbHBwNllsNWhyMFdiRC1EVk9PeUROQmNoZWNrc2ZHM0pwUkRFV294Wm9MWjhVZi1HQUpCdU5vMG82VDRk?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:45:06 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 69740,
-      "category_id": 5,
-      "title": "[미국 특징주] 합병 무산 테슬라, 로보택시·휴머노이드 사업성 입증 압박 - 뉴스핌",
-      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13NEJlUlIzZDVrenNrY1QyaGlSNjYxV280R3R6elBocXZmZXFKM3JSS1VObm5xZmRiLW02eW8yOTNFX3lfTUY0ZGpJR2RZRGkxRnl2Rk4wTUVfWlJw?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:30:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 69743,
-      "category_id": 5,
-      "title": "빅웨이브로보틱스, 삼성重에 휴머노이드·‘하이퍼 파운드리’ 공급 - 파이낸스스코프",
-      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjOC1ZQ1ZOQWVLWTcyVU84TkRwMFQ1OGt3MEQ2VHJYMGJqVXJSTGwzUDkxMTYwQ1c3QlkwaDEycHRIb0YySnQtckdhWWhqZENJOTRFNVVkQWRrYU9zMUF6bUZROEdhaDRMdFE?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:28:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 69747,
-      "category_id": 5,
-      "title": "빅웨이브로보틱스, 삼성중공업에 휴머노이드·개발 플랫폼 공급 - 이데일리",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQamFfeDZKR3VXZVdBR2dKTHp5MkplQ1dMTF9UMDF3Tm40dWhuUE16ejhMRm5penVfakxmdDhvZlQzb3UzVkdCSnV0NWxfb0FVNDRYTTVCd0FyV2F0YU45NC1xekRBTVBSdWFNWmpPSEFGZVV6NFpZa1l5dXlmdnBIaA?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:25:03 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 69936,
+      "id": 70706,
       "category_id": 9,
-      "title": "'양자 쇼크' 비트코인...커지는 '암호화폐 무력화' 공포 [Y녹취록] - YTN",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DVXQ4cU1uWUl4Rmx1bUJ1bUFmUm1uRlNiT3J2WXNJSEN6eWFPWmFnZ2pLd3J2ME0xeGVHdUUzNmRCc0dfN3YtTWE5QkNPa2tta2lBcnB3azYzR0sxaHc?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:18:00 GMT",
+      "title": "암호 해독 공포에 움츠린 비트코인…비트와이즈 \"양자컴퓨터가 최종 보스\" - 디지털투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJbm5Vbi1HZHZlWGRRbGtUSUNEY0cyOXJpWFUyTGNBVXJiLWl0MlJfLVpSM0FWS1NlYVh4Skdud1VGNkI5Z1NPLTllMG5xM1NhMzM2UWFSZ0JNdEhJWFRtR0dsY1JEaHE2Q05ITHY3LXJwY2s?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:43:44 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 69644,
-      "category_id": 5,
-      "title": "토요타(TM.N) 연간 실적 가이던스·주주환원 가이던스 상향..로봇사업 본격 진출 By 알파경제 alphabiz - Investing.com 한국어",
-      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LYXpCcWpUTFRxZHpidm9FTnVrbkJIYkxQUGhUT1RNS3djWmo4cGpEMDE3WnNpaGpadVl3X2RIWEQ1ekRsRFdTQ2FibnBIY2JTUUM5c2NMbURBMm1VVHNMWFAzTXNXY2tFUFJpYTV4d24?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:16:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 69938,
+      "id": 70704,
       "category_id": 9,
-      "title": "블랙록·코인베이스 등 9개사 뭉쳤다…비트코인 '양자컴퓨터 방어전' 본격화 - 디지털투데이",
-      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00VzdFZkNFcGJ3VlZwZk51S0U0RkFPQTNqSk9ldjMySVROY3ZnZGtpMkdlb1o1SzFKNEJta0RzS0lLS1hVSlZGNEZyZEQxZGdGenVRdFpnYUxNQXVmV21VcEdFZzVLeWVLUWdMdWRnWnNHYms?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:15:54 GMT",
+      "title": "양자컴퓨터 시대, 금융 보안 빈부격차에 대응해야[편집인칼럼] - ER 이코노믹리뷰",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05Qk1HR0xmTmJSclF3YWVsRllxcDNRNmVCanVqa0RYMkJfdVJDREJKNFd6emtnRHZ2SkFmemdTQ2QxalBuNUVoa285OU1nQUY0VUFWOFZqeVV1VGozWTdZR25VU3dfZWsxeTJRRA?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:43:25 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 69603,
+      "id": 70495,
+      "category_id": 6,
+      "title": "삼성전자, 美 모덱서스 145억달러에 인수…AI 데이터센터 냉각 사업 확대 - 비즈니스플러스",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IRDhqRTZxcHZlSHE5QUpYNXRJZHR0akh5SkczaTR6YjFjbkVZQ01lQW1VaFo4eE1lTFp0dkFZZUlubm1MWVlvTDRXQU5UTHpseUt1Ylc0RzJablZzaEcyYWdnMS1IOW5tWHBrcmhR?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:42:53 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 70442,
+      "category_id": 6,
+      "title": "삼성전자, 19조원 역대 최대 M&A…AI 데이터센터 냉각 시장 선점 나서 - 산경투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BVFpsZk4tM0w4bzNnTG50MlFZQ0xjMUJxdE5melpXa2szMDZ5cWtSdTFOemtjbjQzemFJcEJPS2VlUkY2ZldJcFdPVGJ3V0ZlelRvdXh2a3p6ZlRmYXBaNzYxU1JlbDhWaS1BSHhpbzPSAXRBVV95cUxPcGxnSUxzVi1zVEdlUTRNOWZidVpyR0RDMEFtUE42blhGTm9HUWw2cVRLMkwtN2lacGdoYlU2aW1qeUJKR1VVSnRRSHpaX1VrVDVfMlJMZ2JKa1B4SkhleDhCTlhCZzJUaDhzemdsTjJfYzVYaQ?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:42:33 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 70208,
       "category_id": 5,
-      "title": "계명대 동산병원, 로봇수술 1만 례 기념 심포지엄 - 의학신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41M1RoeE1sQ0xWenpQeTBwSFE5anZUUHVFSE5Cbnd5RlEwR1VzblBHb0g1eGprOXJfQXpfUFJQcmwxYTJjZVM2RnNHbTRVUldoV0FHeTljM3FKcHFDX3d1Y0xSWFdxN0gwVkE?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:15:41 GMT",
+      "title": "애플, 로봇 팔 달린 '홈뷰' 내년 출시…AI 집사 현실로 - 지디넷코리아",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GXzlwOXVsNTBpRnpaRXBoUkRoQWNEaFpJRjhlSUJqN0lvZ2EyT182N1JReDlQMWptQ0FsU3JYYUMwTDdSa04yRklPQWJEdVRtUjFBX1NB?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:42:31 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 69915,
+      "id": 70448,
+      "category_id": 6,
+      "title": "삼성전자, 모덱서스 19조원에 인수…AI 데이터센터 냉각시장 '정조준' - 핀포인트뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0MHRiQXlHdHQzLW9aM2FOU3pQR0xtUXZ6RVFHYjBmanNpcjR3MExjeXprck8wcWZaLXIzNlp0R2NxMk45UHIxVWZUa3RYVGRFUElFVzE3WTFxVXEyRFBkdFVoWkdnY0t5VjYweTNtcVVUcTTSAXdBVV95cUxPSFltZ19UVWlZQXJmVEZaOTNxdzN5cXExS0l6eHdaZ0wtcjdubm5YUElVUU9PeHNQTzhVOGJvLVItODBBeTZqNEpHN202ZmpMQ3FKQ2NoNUFEZENWTW5rQUVjbkh3Sy1uY2Y0RjBYNWEwZTMzZ0MyRQ?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:41:52 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 70510,
+      "category_id": 6,
+      "title": "삼성전자, 美 모덱서스 지분 100% 19조원에 인수…역대 최대 규모 M&A - 브릿지경제",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FWkN2X0V6blMwcXNpTXJLNklOdkdfc216QUUybnY5cDlsUERTMDhEbHpKYkpyTWk3c3p6VEpMOFM4NjhpQ09CSDIyejNtNk02ZG02LTVFTlJVUQ?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:41:00 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 70465,
+      "category_id": 6,
+      "title": "[The Numbers] 삼성전자, AI데이터센터 냉각 선도기업 美 모덱서스 인수… 반도체 다음은 에어컨? 19조원 베팅의 속뜻 - 뉴스스페이스",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfc1hheWozdW5VeUdZdXZ5QUxOOHFXRmNJYno3RzRnY0NwWmQwdmVPd203Zzc3aHUxMVJwRUJ2RU5RLWJOOTJlbVlxNV9CLTdMaTVyRXVIaTdhOUdTUGRBNQ?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:40:52 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 70513,
+      "category_id": 6,
+      "title": "삼성전자, M&A 승부수…美 모덱서스 19조에 인수 - 매일일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jT1JjNXE3T3VWWGdlNUQwV0ZXUHFUMFowQ1JiVlFwWGRHN2RyLWNLR0tBRFI5QWNpT3RBTVhpMTEzWGRQNEtQN2c0N1FSX0ZZV3V0d0ZHX2ZxcHh6ZlRxdUlXSDg?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:40:44 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 70290,
+      "category_id": 5,
+      "title": "중국이 무리 지어 싸우는 늑대 로봇을 공개했다. - Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOGJiYnFoaUxjeTFKOTJwcl9vQzI3eGh2RFAwR2wtaWhjeWc1a25Zd1c2YzlKUDQ1UGZyMXl1SWlpd2NQY1l6MFVBeWI5RVNHNFFDV0daQUpaa2t3TXEtZUpCSnZNekNMaFhoOGI4VU9GaEhJZlYzLTYxYjNxZ0t4WTV3?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:39:41 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 70229,
+      "category_id": 5,
+      "title": "[모닝 리포트] \"네오오토, 로봇 감속기 사업 확대 기대\" - 뉴스핌",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE53aFNOSnItaGFTazkxcFJlYXh6VW5OU2NVdWRQRlRJMElqVURxODFXUm0xUFZrQkFjOHVUZzNwSFlSekxaS3lFdE81eXBZQmtabFdTeVdEYXotb3lX?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:38:00 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 70451,
+      "category_id": 6,
+      "title": "삼성전자, 美 AI데이터센터 냉각기업 모덱서스 인수 - 아시아투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5R1VFMFd4YlhKVGdSY1I2Wm1kQ3Mxdl8tQVZ4blZ0LXBPTGtGd1g1QVhQM3pCTDBnVV9iUTJka09GdU5NclQ5aFFsb2xZdDl3ZkdndnBvUXRoZXY1Nkw4Y1ZjTjdpSFdfbWpDag?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:36:32 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 70443,
+      "category_id": 6,
+      "title": "'이재용의 빅딜' 삼성전자, 미국 AI데이터센터 냉각업체 모덱서스 인수 - 신아일보",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xOE82NmNibE9PWG13V1ZnRjVUaTJCaDlsNG5zMnJvandpeGhVdERjUXlYMGQwbzJFdzJXZ0RreVJBNEp5Y3k5bjRGWUlJenNJM0lERXF6REE2SUJTS19FdlNFVnlzOFl4d1JLRFV2YWM?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:33:48 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 70494,
+      "category_id": 6,
+      "title": "삼성전자, 美 데이터센터 냉각업체 모덱서스 19조원에 인수 - 주간한국",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wRGd2MVpDNmNDMjJTSzZnVGM5ejU0ZVhsRlg2allqRk1YQmxsaUpNVEtmSEQ1YWt2d0JFWnRnTlJjdWRSQ1I3MGNYeldyVjhQdWNkSnJuQXd0TEtOZkxkS09QRHpGbnVYMDRkcVZ4UXjSAXRBVV95cUxPYU1jZ184eDFRWk0zamNxYUNqNzNCVkFEX05BeHQ0Uzd6WGlOb0RGcUhjWVVRTExITlRuVGxPbko0bmZnelgxWEJKV1Jaa0MxcS16UVlqNFlSU2FwQmQ3S0Znc3ZrVkVlWlBQNWR6R29xLWdvaw?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:33:29 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 70509,
+      "category_id": 6,
+      "title": "삼성전자, 19조원에 美 모덱서스 인수…AI 인프라로 사업 확장 - 대한데일리",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3YjdZUUN6U0l1T0pxREVSTElyVE1mX1p4emhENFgxWjBMM1dreUtKUC1ic0VndUI5SGFXclNNdEY0YnVoek1SNm1FZnUyNXB4N2VSWm00WmUyajJtR3FERWM5eUR1VjNDNUh3?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:31:14 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 70499,
+      "category_id": 6,
+      "title": "\"반드시 필요\" 19조 베팅한 삼성…북미 공략 '광폭 행보' - 한국경제",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05dTJoMGx5ZGN5SDhRY1NUVXhucUVGSjRSd1NFYXV6MUZuZlJLN3dzb3ZWNE9SeEtvVlp2aExrenhldlV1dVN5VzloUENOSXNwU0lGS2tITEo1Zw?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:30:25 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 70245,
+      "category_id": 5,
+      "title": "SKT, AI-RAN으로 로봇 제어까지…6G 네트워크 기술 공개 - PRESS9",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95NlVxNS1kMFpFTVJLM25MSXlCbzJhdmNZdFBYX1kxNmJCY3JIMDBINTMyeUdwTEtBblQyQk1uTEpSN0xkeTloQ1FVaERac2RZTHVjQWJSVDJPZlZrNkFYc3ZxWXY?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:30:12 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 70693,
       "category_id": 9,
-      "title": "아이온큐(IONQ), 노치컴퓨트와 다년 계약…美 유타주에 100큐비트 양자컴퓨터 구축 - 제민일보",
-      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QcC01V2szeEpVeWVSNmdOOUx5bEFRel9Wb1RMOE5tQVJrOXZSVzZuTy1SRG5heXo0UURfQWtER3YwS0pjTGtDdFNHckRoYlJkTkx4c05jV2UtOEIwZDlCYjJvQ3hiUQ?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:06:44 GMT",
+      "title": "이퀄원 블루 프로젝트, 유럽 양자컴퓨팅 그랜드 챌린지 선정 - 양자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90QnRhVWh1cDdud2tQZndBeUJoSWIySy1jaGktbFJvOU5ORDZKR0ZWdEREek9wTktyb1BuTXNkTzdjQVVBRWZoSEx4TTQ5UHR6dDgzcjhCT2xqRmpkU05tSVM1VkxxVmVERHlvNGZnVQ?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:30:00 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 69969,
-      "category_id": 9,
-      "title": "바이낸스 대표, 비트코인 양자공포 근거없는 소문 - BeInCrypto",
-      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9aR2EzdnJYNVRjcG9KWUFDTy0tVmNXUGE3VW4wVzd0V2VmRkZ0aXBWbzdmeGZoWDBTSGMtWThSanhUcjNCRDdXX3RBckpicGpnbHg2SFJPZm9YTW9SbzcxSDFYeHVDRlFoNktWLWNGRDFtcVczWVdCTkhn?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:05:23 GMT",
+      "id": 70450,
+      "category_id": 6,
+      "title": "삼성전자, 美 AI 데이터센터 냉각기업 모덱서스 145억달러에 인수…미래 성장동력 확보 - 이코노뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqanBwNU11aWxFa0M1a1FGdS1FZE54azFUenI0TDVMZldBMVhVU1JvRmtiYUQtclBiQ2U5emRDWjVoWGJpOXc4MFRnY3BMeGRkWmg0aVplTHVFMldGNXVldnRFajhPN0oySGhMMUlUMA?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:30:00 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 69586,
-      "category_id": 5,
-      "title": "\"현대위아, 내년 열관리·로봇 사업 부각…목표주가↑\"-다올 - 한국경제",
-      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11Q2F2Q0EtRjRDVUNiOHdRSloxX3M4QjZZWDRTV3p6WFBoQVFpYlNJZWJiZlB6S0ZoQjc5NFRaeEFVSm5OQ3RpNm9ZVnhCeEpPWDFCbUtfZE1HUQ?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:05:08 GMT",
+      "id": 70508,
+      "category_id": 6,
+      "title": "삼성전자, 美 냉각기업 19조원에 인수…역대 최대 규모 M&A - 포인트데일리",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZSnozQ3RGMkFPM2hidktwTUtRdXl5LWRXaVNFZl9qYU9Zd25BVlFSR2lQSWJLZWVHUnJRb1BuMFAtV2tjTXk2aUpPZnU4TXBYX3BzbUl4NC1oRjV1Q3pTdlRPWFFRbGIwRzgxbjE5bjLSAXRBVV95cUxOVzBRTVpFU0xqS2FVYnM2cXFrMlV1R184ZXFsU3FBbldaWTRSNnV1bnlrY2dySXdjYmRMQVJ4azJ4QjhyZWJDZnlBaWwweU5iR1BrTjBtZU5NV1pqVEFySkFWejJoLXRjdEdkMW4wS1MxZ2N6cA?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:29:52 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 69618,
-      "category_id": 5,
-      "title": "NH證 “美·中 로봇 규제에 韓부품사 기회…보스턴다이내믹스 자금 조달 주목” - 팝콘뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8ta0d0LXJSVGtFNDhDVmNWLXkwRnhaSTY2c2ZnY19BVlUyVlZONkRQXzJNRnk0bU9fQURTbVNXMGhyXzJPOUR2MUdtc3J4U1dmeFEyNnJGOC1mUzVLLVZzXzJfM1pCUGp1WVFuN0xzSdIBckFVX3lxTE1QMmlwWTR6Qy1TbmhhOE15cTVOV3VnVDFLM2MwMHFOS3BIRXFqQl8xOXYtWUF4czVuZ1B3Y05zajMzTDBGblFzcFpNcUF2cHdTUFhZSjhXTHRIdVZVQXpYdkJuemFSbFFvbXVKQWFmY0VTZw?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:00:42 GMT",
+      "id": 70644,
+      "category_id": 8,
+      "title": "AP위성, LIG D&A와 천리안위성 5호 전력 공급·발사장 지원장비 개발 계약 - 파이낸스스코프",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qT2t2OFZxRGwyc0NTZlJjb3BMQW4xX0pOMzhCZkttTXdtbXRtc0thYmpjMnE3VExEdzZTZWdYdzFjTFR1MU9jSnM1Ym5QTzNKRzl0RmsyVVFkVWdiRlZyM0pSbS1yMWVrZHc?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:29:00 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 69474,
-      "category_id": 1,
-      "title": "반도체 호황에 10월 경상흑자 503억6천만달러…역대 2위 - 연합뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CckNadXBQa1dhQ1Z0M1o2eXA4dXh4WEpLaWR6bDVpWERFbDVoX0hJVjFJLVYyZDV6YzZ0SURsY0NzN1p4Z0w0RXRaU2UwcWRwOGZiMDdsTXFNbknSAWBBVV95cUxQMFZocC1BdEVWLVpyeWJRTDRGamR5TV8weGQ1ZmJkYnQtaFdoZTlBY1FtZHE2T0JlYlpaaUNZcEV6NXoySVpNbEw0Y1BrQjVWSVBGdWpIQzVrdFhIYl9YY0g?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:00:02 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 69744,
-      "category_id": 5,
-      "title": "[휴머노이드 사령탑 ②] 송시용…46세 LG전자 전무 승진 - 자본시장뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aY1ZlUkZnQldkTGFPRFNWMExJczJSV1RNXzBJRWdEX3FldDNYZXhKTk9LMVVvZmRTYm1hM3dPR1MtR21KNXJ2aXFjQW1SRFZiTTVYQzVxYVRFazJVLUNaaVRIMGdtR1E?oc=5",
-      "published_at": "Mon, 07 Dec 2026 23:00:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 69602,
-      "category_id": 5,
-      "title": "바디프랜드 조사, 로봇청소기보다 ‘마사지체어’… 건강·휴식 트렌드 반영 - 이코노미톡뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BZXRrcUU1Z0FsbVhwZ29rZGloV1liZ1RZdGdQemVZcXN6cTBUR09hMFJJSXI3MV9NOHJzN2pZTVkyemtkam44XzNrUUt2OXo1SVFiWm5UZzd2SS15UUxWZzg5YzFnVHdpc3VKRFhR?oc=5",
-      "published_at": "Mon, 07 Dec 2026 22:58:32 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 69593,
-      "category_id": 5,
-      "title": "레인보우 손잡은 현대로템, 3000억 베팅한 LIG D&A…'로봇개' 맞대결 - 뉴스1",
-      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BX3lxcHZ2S2ROTlBPSVl0SE5XWjZIc0djbkNqYVFUbWhKTHItcWxTX2x5TUcxV3BHajd2aDM4clpFeDBSNWlEWjJVbUctM1NrZkZKbjlFR3Bidzc5eDUxbzBSenA?oc=5",
-      "published_at": "Mon, 07 Dec 2026 22:56:07 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 69984,
-      "category_id": 9,
-      "title": "'폭락 후 반등' 비트코인, 양자컴퓨팅 공포 넘을까 - 컨슈머타임스",
-      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYbGxfVk12Zm9hZVJ1Nm1GM3Itei1lbUxVMDZrcVhNMVZZenZNbWRpS1V5cU9qMTNkUXVaYkZIQlRVQ0k2RkFDX0R3Qm9EelRYejlFczJyNHR1UGR4N21tVG5SY0YwZWZPb2c?oc=5",
-      "published_at": "Mon, 07 Dec 2026 22:54:35 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 69585,
-      "category_id": 5,
-      "title": "현대위아, 열관리·로봇 사업 성장 기대…목표가 8.5만원으로 상향-다올 - 마켓인",
-      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FNm9JZWhWa290c3l3aXpwRkEyd2kyeHFFNkpFanQ3WWZhUHJDVWM4Q1k1UFdXdE1ONnpzRnFQbG9obk5hZHJTTDFkZXhuNy1jN0VibjczYy13d0tnUjM2ZzUxUG04WDYyZ1doeHFyS2hBeTQ?oc=5",
-      "published_at": "Mon, 07 Dec 2026 22:54:21 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 69724,
-      "category_id": 5,
-      "title": "AI가 돈이 되는 시대, CES 2027이 답할까 - 디지털포용뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14aS1SUWliR0RtNU9wNmxNSkRKdHl3bE1peUgxMmNRdl9XOENxQzZmZFJWUVRsRzBqR0tLTXRpRHZ3RHVQR19Wbk5aYVU1dw?oc=5",
-      "published_at": "Mon, 07 Dec 2026 22:51:04 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 69922,
-      "category_id": 9,
-      "title": "커지는 사이버 보안 위협…보안·양자컴퓨팅株 상한가 행진 - 머니투데이",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WWVpXVE04bnlHRjNVaUxjbmtSZlpYZ29rS25JSEtrS2FxaEpOWXV3dHF2dWxhemNjLVZNV25RcW1fSlVXWEplSlRXanJkcTVhbk1rX3VRdlRKX09MM3c2UVV3dFZ3RWVk0gFuQVVfeXFMTmNHNm81REM3VDFPcEpqTFhuVFluSWlIOWtHd3dOVFhoUkY1eUt5dDR0czM1bWtTcXpnLU9MZXdwSjlxN21qYThmMkVTaXNFR3duN2UtMHNoemFuRXZfQVlwY0xkaGFrS01PSlUxcmc?oc=5",
-      "published_at": "Mon, 07 Dec 2026 22:42:41 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 69729,
-      "category_id": 5,
-      "title": "엔비디아($NVDA), 뉴립스 2026서 로봇·대기 AI 소개 - 토큰포스트",
-      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNUGJtQUQ1M1p4d0F0YjVjQm05c1ZSZnNBek85Y1VpUUc0VzVoejc0elNRa3dfa2k3cG5WcXV2NjBSbmVlOExYajNWQkhjd3B40gFWQVVfeXFMUDk5R01xZG50dFlRMTVQaUZibDVGSkdFTmtDRjFKcDhVeDlDQ0hjbURBRmVYLU9lYmNSZlBfSTdlNFRGRnpWQmlKaW9FSEhNcW4tTHdkWWc?oc=5",
-      "published_at": "Mon, 07 Dec 2026 22:39:35 GMT",
+      "id": 70460,
+      "category_id": 6,
+      "title": "삼성전자 'AI 데이터센터 냉각기업' 美 모덱서스 인수 - 중소기업신문",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iVDlnZ25xWV9fTmhJT3A5VkFUZ2xZd0ZfU3JITTFxN2dwbzFHR2tQTzYyZHFSV2Ria2dSMVJvTkNNNm5wUGpWOWJVQXhoVVp5amVBOHlQcWZfa3k4OUs0bVBFMFhwT2NUby1PMg?oc=5",
+      "published_at": "Tue, 08 Dec 2026 23:28:31 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
