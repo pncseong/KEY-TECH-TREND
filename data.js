@@ -1,5 +1,5 @@
 window.techData = {
-  "last_updated": "2026-12-20 09:08:31",
+  "last_updated": "2026-12-21 09:08:25",
   "categories": [
     {
       "id": 1,
@@ -15105,6 +15105,80 @@ window.techData = {
       "published_at": "Sun, 22 Nov 2026 09:39:50 GMT",
       "summary": "1. 일본은 군사 목적의 우주통신망 자립을 목표로 대규모 투자를 진행하고 있습니다.\n2. 이를 위해 레이저 광통신 기술을 활용한 수백 기의 위성을 발사할 계획입니다.\n3. 이는 일본의 안보 전략 강화와 우주통신 분야 기술 주권 확보를 위한 중대한 움직임입니다.",
       "tech_stage": "Commercial",
+      "investment_impact": 8,
+      "key_tickers": []
+    },
+    {
+      "id": 77423,
+      "category_id": 3,
+      "title": "아마존, 美펜실베이니아에 SMR 12기 투자 추진....DL이앤씨·두산에너빌 협력 엑스에너지 낙점 - 더구루",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16dmdVUk1mcnRFaDFOVFVvSEl5aERCanhqNERTMWZ3MmdWTF9jRjdqMjBIRUtmeU5tNmZTMlpSNXJDRHZicWJsMWpJdTlzTGJjc195aGlVYnNFNmJOVlJURnItaw?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:50:33 GMT",
+      "summary": "1. 아마존이 미국 펜실베이니아 지역에 소형모듈원자로(SMR) 12기 건설 투자를 적극 추진하고 있습니다.\n2. 이번 프로젝트의 SMR 공급사로 엑스에너지(X-energy)가 낙점되었습니다.\n3. 국내 기업인 DL이앤씨와 두산에너빌리티가 엑스에너지와 협력 관계를 맺고 있어 관련 수혜가 기대됩니다.",
+      "tech_stage": "Commercial",
+      "investment_impact": 8,
+      "key_tickers": [
+        "AMZN",
+        "375500",
+        "034020"
+      ]
+    },
+    {
+      "id": 77354,
+      "category_id": 1,
+      "title": "이재용의 '현장 지도'…반도체서 출발해 로봇·에너지로 - 톱데일리",
+      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50Z19Dbmd4cm9RenRfdUN0YWYxM2pfek1MVjAwQ3BFN3hjUjVyS1lmeXNJcUtBSHZCcm5lVktzb21oZkpfY1FGSFJtQjdrYUFV?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:30:00 GMT",
+      "summary": "1. 이재용 회장이 반도체를 시작으로 로봇 및 에너지 분야까지 현장 경영 행보를 확대하고 있음.\n2. 첨단 기술 분야 전반에 걸친 그룹 차원의 투자 및 사업 육성 의지가 확인됨.\n3. 반도체, 로봇, 에너지 인프라 간의 융합을 통한 미래 성장 동력 확보 전략이 본격화됨.",
+      "tech_stage": "Commercial",
+      "investment_impact": 8,
+      "key_tickers": [
+        "005930"
+      ]
+    },
+    {
+      "id": 77430,
+      "category_id": 3,
+      "title": "iM증권 “두산에너빌리티, 美 223억 달러 발전소 사업 수혜…원전 수주도 가속화” - 팝콘뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xcDVSdGFwc183TTNfMHRhQ3Awcy1oS3hMc0QxUnlvVHozenZ1cmpxVXlpNEsxNFhaeXhiMGFuQm9UU2d4TWlRT3hPVVFwdnY2VXlzZkIxQVRTS2RaLVBCY2FoakFYc205RGRHbkxR0gFyQVVfeXFMTlVRdnA2MlA3bFNDMk1oOEQtamJHYWswTU0yc01lZ2pNcnlzVmFNS2VMOEJHS3JQTWktNjF5UlBqNEpoTzJRM2R0UlB5dDNQMWtTdjNCdEIyaWxCMkEtMk5MY1VhZlR0NlZSZ3E1eVFVVFVn?oc=5",
+      "published_at": "Sun, 20 Dec 2026 22:56:48 GMT",
+      "summary": "1. iM증권은 두산에너빌리티가 미국의 223억 달러 규모 발전소 사업에서 수혜를 입을 것으로 전망했습니다.\n2. 관련 발전소 사업과 더불어 원전 관련 추가 수주도 가속화될 것으로 분석되었습니다.\n3. 동사의 해외 대형 프로젝트 참여 및 원전 수주 모멘텀이 강화되고 있습니다.",
+      "tech_stage": "Commercial",
+      "investment_impact": 8,
+      "key_tickers": [
+        "034020"
+      ]
+    },
+    {
+      "id": 77424,
+      "category_id": 3,
+      "title": "[생활속 과학이야기] SMR의 봄을 기다리며 - 대전일보",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lZ3Z2SEZVeWc0Y1hJNGFDNDNfRTZicUJ5VDJ3c1FVbW5FY2Nxdmw5OXRROGdmM0lfMDBLYllZTlhjM1FmNDlRZEFRelBnV1U4RjcyWllRRFBRVkxHeGxKWDcxTlZlUjltS1hUMGp6VdIBc0FVX3lxTE1LMy1VZ1RxeUlscGg2UXpNaDM3dThuR2o0Z1N4emNoWGRaYTI0cTd0X3RZNWo2OUFVQTZGQzk1TEZrNUxWdEFNTzQ5Sy1BaC1PTkdZSmVCc0RWaDhzU2pmMzB5ZU5ITVpHeDNrSGJDOUg0T3M?oc=5",
+      "published_at": "Sun, 20 Dec 2026 22:00:00 GMT",
+      "summary": "1. 소형모듈원자로(SMR) 기술의 발전과 상용화 기대감이 고조되고 있습니다.\n2. 전력망 및 AI 산업의 폭발적인 에너지 수요 증가에 대응할 대안으로 주목받고 있습니다.\n3. SMR 관련 기술 개발 및 정책 지원이 가속화되는 추세입니다.",
+      "tech_stage": "Pilot",
+      "investment_impact": 8,
+      "key_tickers": []
+    },
+    {
+      "id": 77465,
+      "category_id": 4,
+      "title": "1784억 수주 세미파이브, 삼성에 'TSMC 알칩 공식' 심는다 - 한국신용신문",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByT1RqR3A5aE9kaXg5TkRnMVZYME11VzY3WWRRdkw4YTR6Zm9sekZobkljYm9VX0l2QWZxdkRlOWNMbnVhYkZsTjBkZksyOTFyRWN0LUJ1cDBqMjNqTDIxZjI1NDhkWVVnT01r?oc=5",
+      "published_at": "Sun, 20 Dec 2026 21:39:00 GMT",
+      "summary": "1. 세미파이브가 1784억 원 규모의 대규모 수주를 달성함.\n2. 삼성전자 생태계에서 TSMC의 알칩과 같은 핵심 디자인하우스 공식을 적용하려는 전략을 추진함.\n3. 파운드리 및 주문형 반도체(ASIC) 생태계 전반의 경쟁 구도에 영향을 미칠 전망임.",
+      "tech_stage": "Commercial",
+      "investment_impact": 8,
+      "key_tickers": []
+    },
+    {
+      "id": 77639,
+      "category_id": 7,
+      "title": "‘오래된 미래’ 뉴로모픽…피지컬AI 타고 산업 현장으로 [허진의 테크토닉] - 한국경제",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QVnVzVVVzbm91cVEtdmswcTA1NjY3cVBERWpyaFVxaHlfc1NkekFFOS1OeE1KdmlqMWhxZ1N4VXF1LXpjQUpkS0ZwdFhTczZ6TXYzN1JnWjVVUQ?oc=5",
+      "published_at": "Sun, 20 Dec 2026 14:59:02 GMT",
+      "summary": "1. 뉴로모픽 기술이 최근 피지컬 AI와 결합하며 산업 현장 적용이 가속화되고 있음.\n2. 인간의 뇌를 모방한 저전력·고효율 연산 구조로 차세대 AI 하드웨어의 핵심으로 주목받음.\n3. 로보틱스와 엣지 컴퓨팅 환경에서 실시간 데이터 처리를 위한 상용화 가능성이 높아지고 있음.",
+      "tech_stage": "Pilot",
       "investment_impact": 8,
       "key_tickers": []
     },
@@ -33652,6 +33726,66 @@ window.techData = {
       "key_tickers": []
     },
     {
+      "id": 77344,
+      "category_id": 1,
+      "title": "삼성전자 HBM 비중 63% 전망…전체 이익은 감소 가능성 - 매일일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQSFpYRGdEMVdHeVhscFBzUW9IMURQUjFTNGxpUmVJUXU3TE96UGhQeW5JcExrc1lZU0ZORmVwYkhTSjZQN2J1NVVoU2NrYzBFYldvTE9UQWJFTUNiLUUyVkNuTWk?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:54:45 GMT",
+      "summary": "1. 삼성전자의 HBM(고대역폭 메모리) 비중이 63%에 달할 것으로 전망됨.\n2. HBM 비중 확대에도 불구하고 전체 이익은 감소할 가능성이 제기됨.\n3. 메모리 반도체 포트폴리오 변화와 수익성 간의 괴리가 발생할 수 있음.",
+      "tech_stage": "Commercial",
+      "investment_impact": 7,
+      "key_tickers": [
+        "005930"
+      ]
+    },
+    {
+      "id": 77346,
+      "category_id": 1,
+      "title": "범용 D램이 영업이익 주력…HBM 2028년 이익창출 주도 - 코리아리포트",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41N1ljN2hVNERYMVlSZ0JKYWl5ZzdkSHEyTVo2c19Qdy1RSFNGdHdzZzNiWFRkSjZwd1RtcnI1ZkN2U0xTSXZxSm04NjJwUFc5VHNIYi13dldaaklhUy1YQmpfaUpjNllVaHdoRXdIcEk?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:49:02 GMT",
+      "summary": "1. 범용 D램이 현재 기업의 영업이익 주력원으로 작용하고 있습니다.\n2. HBM(고대역폭 메모리)은 2028년 본격적인 이익 창출을 주도할 것으로 예상됩니다.\n3. 메모리 반도체 포트폴리오에서 범용 제품과 차세대 HBM의 수익 기여 시점이 다르게 전개되고 있습니다.",
+      "tech_stage": "Commercial",
+      "investment_impact": 7,
+      "key_tickers": [
+        "000660",
+        "005930"
+      ]
+    },
+    {
+      "id": 77615,
+      "category_id": 6,
+      "title": "AI 시대의 데이터센터 기술 15 : 2026 OCP Global Summit 참관기(3) - 기계설비신문",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mUnBpT0g2Tkl4QXpSMGk1NXRpbHVXUGpzbGtlZVgzdmhlWGFMQ01CRjd6MmNJQWVEM1lhMGF4THRXS1plbHRONjYyLXFFN3ZwYXJzR09xRFFxbHQxSTVwdXg0VF9hTFN5X21Cbw?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:11:23 GMT",
+      "summary": "1. 2026 OCP Global Summit 참관기를 통해 AI 시대 데이터센터의 최신 기계설비 및 인프라 기술 동향을 분석함.\n2. 고성능 AI 연산으로 인해 급증하는 데이터센터의 발열 문제 해결을 위한 냉각 및 설비 기술 혁신이 부각됨.\n3. OCP(Open Compute Project) 표준을 기반으로 한 효율적인 데이터센터 설계 및 하드웨어 아키텍처 변화가 관찰됨.",
+      "tech_stage": "Commercial",
+      "investment_impact": 7,
+      "key_tickers": []
+    },
+    {
+      "id": 77401,
+      "category_id": 2,
+      "title": "전고체전지 투자 확대에 가넷형 산화물 양극재 시장 성장 전망…2035년까지 - 뉴스 및 통계 - IndexBox",
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY0NmQ0ZZQUIxSEMycUV5VzdzbDRCeGRhQmVYSUJHWVZ2dXRRUDJzRUdBcHRZa241Qk4tQlA2cTdNWlNuUWEzaDdVMjNsLTQ4bF9WTjFWa0pnUkFRX0xjZjYwbTVqTktfQUR3eUdCWEtPSGM0UVhWMGVONGdPVmh3VVJESWJWRk1UZHdnelZpdHFiT0xBelMwQ095eHZOX3h4ZV90TFJLR2hnWmI3aUwxU0RkczdLNGhlWFAwaDk0X1E3aVlORWRUS1h0cVlreUdUMVU5NDNnMWJydmtGOWc?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:01:22 GMT",
+      "summary": "1. 전고체전지 투자 확대로 인해 가넷형 산화물 양극재 시장의 성장이 전망됨.\n2. 2035년까지 장기적인 시장 확장세가 이어질 것으로 예상됨.\n3. 차세대 배터리 소재 분야의 새로운 투자 기회와 밸류체인 변화가 기대됨.",
+      "tech_stage": "Pilot",
+      "investment_impact": 7,
+      "key_tickers": []
+    },
+    {
+      "id": 77396,
+      "category_id": 2,
+      "title": "UNIST, 전고체전지 저압 충·방전 효율 10배 높였다 - 이데일리",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMU14Y2NOcnRlSmZyMWZzMFM1aG53LVc2X2poMTJfVjZFT3RMTTVnQmpFbjBIQTNqWHE0X2R5VGU4SS1ZOWdubndOd25kT1BqWjBMS3JHeDdyUVpZa0pIWXAwdXZlRVRUc3ZoSTkxNVRDVzhYVDRzdkdfVHhtd0xCag?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:00:03 GMT",
+      "summary": "1. UNIST 연구팀이 전고체전지의 저압 충·방전 효율을 기존 대비 10배 향상시키는 데 성공함.\n2. 전고체전지 상용화의 주요 난제 중 하나인 높은 압력 요구 문제를 해결할 수 있는 기술적 진전임.\n3. 배터리 성능 및 안정성 개선을 통해 전기차 및 에너지저장시스템(ESS) 분야의 기술 경쟁력을 높일 것으로 기대됨.",
+      "tech_stage": "Laboratory",
+      "investment_impact": 7,
+      "key_tickers": []
+    },
+    {
       "id": 40076,
       "category_id": 1,
       "title": "안철수 “솔리다임 상장 막아야”…BI “HBM 투자 여력 확대” - 서울경제TV",
@@ -34683,6 +34817,19 @@ window.techData = {
       "investment_impact": 7,
       "key_tickers": [
         "INTC"
+      ]
+    },
+    {
+      "id": 77613,
+      "category_id": 6,
+      "title": "SK온, ‘안전과 효율’ 집약한 액침냉각·CTP 솔루션 공개 [인터배터리 2026] - 아이씨엔매거진",
+      "source_url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPMkRMYU0ycHZVVzRURzBQZlJTRWJKTmFLaEhxN3BuWXFSZVFmVnd3UmxKaURPVUZUaWRkb09xUmZGekZ6TDdjQ1ZLbWl4cVdjZ05Na2ZBZWtYNFVzekoyQ1RnVksyd0tqemMzT09aZ3NWdWVNN1JWNzdHTGJCcnczYkYyWXNpUVNPcUdWTXNrSDROZHVwUUN5OUFuWG5TX2RmOUd6U3VuakF2YzJHcnVhSFZBRE5pbWNmTm1iNXJRQWJmUXRYREl2ckNRQVNZVjQ2OHZMOTFrV0R3VGZjOElKb1RZYjJ3OXVjWk9ETGV4cnJCVlY4YjhpRVlYRHNkUXdyV3pZZEJJTDBVelFwNy1fZDNmLVRDV1Y5Q2VpNmdTdzkxSUlD?oc=5",
+      "published_at": "Sat, 19 Dec 2026 13:13:01 GMT",
+      "summary": "1. SK온이 '인터배터리 2026'에서 안전성과 효율성을 극대화한 액침냉각 및 CTP(Cell-to-Pack) 솔루션을 공개함.\n2. 전기차 배터리 화재 예방 및 열관리 효율 향상을 위한 핵심 기술 확보에 주력하고 있음.\n3. 고성능 배터리 패키징 및 냉각 기술 고도화를 통해 시장 경쟁력 강화가 기대됨.",
+      "tech_stage": "Commercial",
+      "investment_impact": 7,
+      "key_tickers": [
+        "096770"
       ]
     },
     {
@@ -51811,6 +51958,63 @@ window.techData = {
       "key_tickers": []
     },
     {
+      "id": 77695,
+      "category_id": 9,
+      "title": "'LG CNS 우군' 佛 파스칼, 사우디 AI 맹주 휴메인과 '중동 양자 생태계' 판 키운다 - 더구루",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94NUhlZkVxSFVKSGRJTFdiWVZQLUtlSHluUm92d3F4dVBaTjRhY2djY3VyUEV5QVV1OXBWQnppVXUtZldoTXF0S0lFTGZGVTlNbFVyMkdNMHF3QXBlRk9NWnZUVQ?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:49:53 GMT",
+      "summary": "1. 프랑스의 양자 컴퓨팅 기업 파스칼이 사우디아라비아의 AI 기업 휴메인과 손잡고 중동 양자 생태계 확장에 나섬.\n2. 파스칼은 국내의 LG CNS와도 협력 관계를 맺고 있는 기업으로 글로벌 행보를 강화하고 있음.\n3. 중동 지역의 AI 및 양자 컴퓨팅 인프라 투자가 가속화될 것으로 전망됨.",
+      "tech_stage": "Commercial",
+      "investment_impact": 6,
+      "key_tickers": []
+    },
+    {
+      "id": 77683,
+      "category_id": 9,
+      "title": "비트코인 지갑, 양자 공격에 안전할까…수탁기업 입증 필요성 제기 - 디지털투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKM1l1M0R1cjUyTGs2LWhvWjBLdHNfR09BY0VlaEJzM3pGczZQWkk0MmY5b2V6UlV3d1FXZ2g2cW0zNTJ5RWdLLXJXRktoWHlHWmZpMVNiZE9zS0NYQlYwOFNhdXdsTEExUWxmWHBPMlh0UDQ?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:47:48 GMT",
+      "summary": "1. 비트코인 지갑 및 암호화폐 수탁 기업들을 향해 양자 컴퓨팅 공격에 대한 안전성 입증 요구가 제기됨.\n2. 양자 컴퓨터의 발전이 기존 블록체인 암호화 체계(타원곡선 암호 등)에 미칠 잠재적 위협이 부각됨.\n3. 수탁(Custodian) 서비스 제공업체들의 보안 역량과 포스트 퀀텀 암호(PQC) 전환 대비가 주요 화두로 부상함.",
+      "tech_stage": "Pilot",
+      "investment_impact": 6,
+      "key_tickers": []
+    },
+    {
+      "id": 77622,
+      "category_id": 7,
+      "title": "“990g 16형 그램 프로”..LG전자, 온디바이스 AI 노트북 CES서 공개 - 데일리카",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaMW9MWU5HX2JENi1TS2Y1UkdmOVpmYS1VTTZMM0xKX0hpY3hMT1dFNjNpZUo2YzZOeG5XRzF5X2p5dUVhazNfMzZVeE9iXzNqeGhLZWdCZEhubXQzZWhiazhFOUdZZGRSWVVaZDh0RXIteHg2X2c?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:34:05 GMT",
+      "summary": "1. LG전자가 CES에서 990g 무게의 16형 '그램 프로' 온디바이스 AI 노트북을 공개함.\n2. 클라우드 연결 없이 기기 자체에서 AI 연산이 가능한 온디바이스 AI 기술을 적용함.\n3. 초경량 디자인과 AI 성능을 결합하여 프리미엄 노트북 시장을 공략함.",
+      "tech_stage": "Commercial",
+      "investment_impact": 6,
+      "key_tickers": [
+        "066570"
+      ]
+    },
+    {
+      "id": 77649,
+      "category_id": 8,
+      "title": "[리포트 브리핑]케이앤에스아이앤씨, '놓치면 안될 위성 통신 밸류체인' Not Rated - IBK투자증권 - 뉴스핌",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jakd3Zk5XOHRRVEswaVg1Y2RVSmd1ZWk5SlhGdzBxZklaV1dCN2kwX1hZcElCSE13QkYyR0d0U1VzQ0dVN29ONEhzbzRSSzNKOUlpZ3RuRjlPSEp6?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:30:00 GMT",
+      "summary": "1. 케이앤에스아이앤씨가 위성 통신 밸류체인 내에서 주목해야 할 기업으로 분석됨.\n2. IBK투자증권에서 관련 리포트를 통해 위성 통신 산업의 중요성을 조명함.\n3. 투자 관점에서 밸류체인 내 신규 투자 기회로 평가됨.",
+      "tech_stage": "Commercial",
+      "investment_impact": 6,
+      "key_tickers": []
+    },
+    {
+      "id": 77651,
+      "category_id": 8,
+      "title": "케이앤에스아이앤씨, '글로벌 2위' 원웹 핵심 파트너 '주목'…\"필수 위성 통신 밸류체인\" - 프라임경제",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tZFlONlJGOV9keEp4TUhMRFJ4bkV3bS0wZ3ZvanJETEYxRExxeDh1T0QtWFJDRFpBRmFYVjd4akt5ZDNZTmFfYzRDTE5Od3RpTk41dHR4SDUyWWQ5SEtDSXhfTVhmd1lEcXpCLQ?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:08:35 GMT",
+      "summary": "1. 케이앤에스아이앤씨가 글로벌 2위 위성통신 사업자인 원웹의 핵심 파트너로 주목받고 있음.\n2. 회사는 필수 위성 통신 밸류체인 내에서 중요한 역할을 담당하고 있음.\n3. 위성 통신 산업 성장에 따른 직접적인 수혜가 기대됨.",
+      "tech_stage": "Commercial",
+      "investment_impact": 6,
+      "key_tickers": []
+    },
+    {
       "id": 39900,
       "category_id": 5,
       "title": "로봇이 알아서 '척척'…현대차 피지컬 AI는 '현재진행형' [르포] - 이데일리",
@@ -60959,6 +61163,54 @@ window.techData = {
       ]
     },
     {
+      "id": 77665,
+      "category_id": 9,
+      "title": "비트코인 '양자컴퓨터 대비' 어쩌나…개발자들도 입장 갈렸다 [크립트브리핑] - 파이낸셜뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40Zkx3YzlDdEcyMVpoVm16SUM0NTFmdUUwektyZFVTdk9icDhOXzNTV2E3QU44dU5WUktjdWlGQ3RoVWlGSHBReU1SYm85RTVESTV5T0QydTEzQQ?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:59:07 GMT",
+      "summary": "1. 비트코인이 양자컴퓨터의 발전으로 인한 보안 위협에 직면해 있습니다.\n2. 이에 대응하기 위한 보안 업그레이드 방안을 두고 개발자들 간의 입장이 갈리고 있습니다.\n3. 암호화폐 생태계 전반의 보안 패러다임 변화 가능성이 대두되고 있습니다.",
+      "tech_stage": "Laboratory",
+      "investment_impact": 5,
+      "key_tickers": []
+    },
+    {
+      "id": 77414,
+      "category_id": 2,
+      "title": "엠플러스, ESS 배터리 라인 개조 수주…100억 규모 - 지디넷코리아",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkTEg1VEs5R0IwQUh0UnJ5Qk5KSU9zZTVGSTdqQ0tuUnp6TXl3emJFSTVlMFMzbEZxRTM0djc0M3RRSEhXTUcxZFFDUlk1ZzF2TkhHQkNn?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:58:03 GMT",
+      "summary": "1. 엠플러스가 100억 원 규모의 ESS 배터리 라인 개조 수주를 확보함.\n2. 기존 배터리 제조 라인을 ESS용으로 전환하는 공정 관련 매출 가시화.\n3. 단기적 실적 기여 및 ESS 시장 대응력 강화의 계기가 됨.",
+      "tech_stage": "Commercial",
+      "investment_impact": 5,
+      "key_tickers": [
+        "050200"
+      ]
+    },
+    {
+      "id": 77463,
+      "category_id": 4,
+      "title": "중국산 태양광 제품 수입 5억弗 돌파… 탈석탄 기조, 中기업만 배불릴 우려 - 조선일보",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOWJicnpkZlhhRmhaWmNLNWd4SklrS1NPa1Jwa2VENFMtR1hua0U2ZlpsdWxJaEVkWG1WLUhnWmJjS0Q1bk1ONFM0RmZNNDZPZ2x5c0RnMUFrQS00MmlRQnFqN01BWVc1cEc5VHhrUVJrc0RRME5nRjNpNkpGdl82VmJlNEliOEl6YjlJWjM4NA?oc=5",
+      "published_at": "Sun, 20 Dec 2026 15:33:00 GMT",
+      "summary": "1. 한국의 탈석탄 기조 속에서 중국산 태양광 제품 수입액이 5억 달러를 돌파했습니다.\n2. 국내 친환경 에너지 전환 정책의 수혜가 국내 기업이 아닌 중국 기업에 집중될 우려가 제기되고 있습니다.\n3. 국내 태양광 산업의 생태계 보호 및 공급망 다변화 필요성이 강조되고 있습니다.",
+      "tech_stage": "Commercial",
+      "investment_impact": 5,
+      "key_tickers": []
+    },
+    {
+      "id": 77635,
+      "category_id": 7,
+      "title": "대화면은 그대로, 무게는 990g…LG전자, 1kg 아래로 내려간 2027년형 그램 프로 꺼냈다 - 테크수다",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQnNuRkl5RlN4dW4zYWZvS1dZRWxjZmxDZlI5aTVRVkxMV1FESDZJVUpFVXBxNzN4ekd4bHZtRE9MUHNwQVNjWUcwSmdMMUJHVWxLZjNKdHF2N2Q5VUNoOHpmVzZrZmtsVTZpcUFFUUJJNC1nWWFpVlkzU2ppTkpsdWZn0gGHAUFVX3lxTFBuY0ZyNHV0a1RIX0xmWjVra2RjMy1CREhibnoyX1ZUSThYZmI1TVlqSVpYZjBnVkY5eFJ1VmYyTUFCNHBta1dPQXhnWnlFYm8xUFlPZ0VwZWhLYkZxNUxuelVLc0QyNk9lRHNNb0c5QlVyZmIwV0xEVUwwRC01dm85WkJjYUlfZw?oc=5",
+      "published_at": "Sun, 20 Dec 2026 13:01:13 GMT",
+      "summary": "1. LG전자가 2027년형 그램 프로를 통해 대화면을 유지하면서도 무게를 990g으로 낮춰 1kg 미만 경량화 달성.\n2. 초경량 프리미엄 노트북 시장에서 휴대성과 성능의 경쟁력을 한층 더 강화.\n3. 차세대 휴대용 컴퓨팅 디바이스 시장의 폼팩터 진화 트렌드 반영.",
+      "tech_stage": "Commercial",
+      "investment_impact": 5,
+      "key_tickers": [
+        "066570"
+      ]
+    },
+    {
       "id": 57517,
       "category_id": 3,
       "title": "원전 인력양성, 첨단 기술 넘어 왜 '안전 판단력'인가? - 에너지안전신문",
@@ -61172,6 +61424,17 @@ window.techData = {
       "key_tickers": [
         "688169.SS"
       ]
+    },
+    {
+      "id": 77611,
+      "category_id": 5,
+      "title": "느끼고 판단하는 4족로봇 만든다…英 UCL 손잡은 K-스타트업 - 머니투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0Qk9aTVFNYnNrS3RMRHhBaFQ1cjRUbFF0dmc2dGdaQ3JpSWJNbkVJWDJ6U1E1WXdVSEM5UERNM1dxRm4ySm1IXzhDbGlvbWV3NGFhbTNyUWVSMFNJVWRpTGp0RmtOZVRSMkHSAW9BVV95cUxQSUJhZ2EyeUtTZ1dCNnQ2cXl2NUpGYVlVS0FCWVpya0NRckpaMml3NjA2YlRhU3lYazZwTFNwMGlUUFZCSmJ3dG5NbTJsY2RhYThaQ0tRa3dwaXZhLURJN3N2U0J5T2N3QkgtYWliV2s?oc=5",
+      "published_at": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "summary": "1. 국내 K-스타트업이 영국의 명문 대학 UCL과 손잡고 느끼고 판단하는 지능형 4족보행 로봇 개발에 착수함.\n2. 단순한 기계적 이동을 넘어 AI 기반의 인지 및 판단 능력을 갖춘 차세대 로봇 기술 확보를 목표로 함.\n3. 글로벌 연구 기관과의 협력을 통해 로봇의 자율성과 활용도를 높이는 원천 기술 고도화 추진.",
+      "tech_stage": "Laboratory",
+      "investment_impact": 5,
+      "key_tickers": []
     },
     {
       "id": 40791,
@@ -68459,6 +68722,17 @@ window.techData = {
       "key_tickers": []
     },
     {
+      "id": 75989,
+      "category_id": 4,
+      "title": "CPO 임명하려면 이사회 동의…보안 전문성 시험대 - 머니투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLcnVsUGJwZVVlc1B6djhtZk9CbktuTHJwQm8tcHlIdDBvN3NqandpdnBsLUt4NDZQd2xVR0xHR0RWd3R2bEFpelRvaTE4ZlZfQlZybzYza2dmUkRNaEZYaU5OUHB6Si1iWkl30gFwQVVfeXFMTTc5V2xVSnVVcEJoTml3NVd0SmlGalE5Rk9xTnE5TE5IU0xTczU1dTgyQU91bHM2S2ZrZ2kyeE9WQmFBZS10aUhlZmhsV2RqUzhhU3BVLVdZSXBQUFlCRDB2XzF1eHFndDFkMUttdFFBMw?oc=5",
+      "published_at": "Thu, 17 Dec 2026 06:47:32 GMT",
+      "summary": "1. CPO 임명 시 이사회 동의 절차가 의무화되면서 기업 보안 거버넌스가 강화되고 있습니다.\n2. CPO의 역할과 책임이 확대됨에 따라 최고정보보호책임자의 보안 전문성이 주요 시험대에 올랐습니다.\n3. 규제 강화에 따른 기업들의 보안 시스템 및 인프라 투자 수요가 증가할 것으로 전망됩니다.",
+      "tech_stage": "Commercial",
+      "investment_impact": 4,
+      "key_tickers": []
+    },
+    {
       "id": 56194,
       "category_id": 5,
       "title": "에이치플러스 양지병원, 인공관절 수술로봇 ‘큐비스-조인트’ 도입, AI·로봇 통합진료체계 완성 - 스포츠경향",
@@ -68938,6 +69212,28 @@ window.techData = {
       "key_tickers": [
         "금양그린파워"
       ]
+    },
+    {
+      "id": 77495,
+      "category_id": 5,
+      "title": "느끼고 판단하는 4족로봇 만든다…英 UCL 손잡은 K-스타트업 - 유니콘팩토리",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzeGdQSG9GRVMzTnhiSUJWVXNDUHUtQ1E3b3VabHZ1eFliU2JmaS1xdnpRcXB5WjM2YU5BZFBoYVExdHZhMldvSl9ZQkdxWm5YZnp5a2V3anRJajJuSVZscmNxSG1sZEZCRXM5dA?oc=5",
+      "published_at": "Mon, 21 Dec 2026 00:00:26 GMT",
+      "summary": "1. 국내 K-스타트업이 영국의 명문 대학 UCL과 손잡고 '느끼고 판단하는' 지능형 4족보행 로봇 개발에 착수함.\n2. 단순한 기계적 이동을 넘어 AI 기반의 인지 및 판단 능력을 갖춘 차세대 로봇 기술 확보를 목표로 함.\n3. 글로벌 대학과의 공동 연구를 통해 로봇 기술의 고도화 및 해외 시장 진출 기반을 마련할 것으로 기대됨.",
+      "tech_stage": "Laboratory",
+      "investment_impact": 4,
+      "key_tickers": []
+    },
+    {
+      "id": 77508,
+      "category_id": 5,
+      "title": "에이딘로보틱스, 英 UCL과 산업현장 점검 로봇 개발 - 이데일리",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUEpxRFN2X09iUEUxQVJnakFiRnpfRHRKSC1ON0RuX1RfZWF1ZEJBZmNqVHFQMjhiYllvbTBMWHlyXzVWUW84M2NlSEtIN1FBT09BenQ0cFYzeTdtZ0Z4cW11SHJQN1dFaFg4Wlptdk1IRG9aTE5ib0xyMlpYTzlOaA?oc=5",
+      "published_at": "Mon, 21 Dec 2026 00:00:04 GMT",
+      "summary": "1. 에이딘로보틱스가 영국 UCL(University College London)과 공동으로 산업현장 점검 로봇 개발에 착수함.\n2. 글로벌 대학과의 협력을 통해 로봇의 안전성과 현장 점검 능력을 고도화하는 기술 연구를 진행 중임.\n3. 산업 현장 안전 및 무인화 점검 솔루션 분야로의 기술 확장 가능성을 보여줌.",
+      "tech_stage": "Laboratory",
+      "investment_impact": 4,
+      "key_tickers": []
     },
     {
       "id": 40768,
@@ -75906,6 +76202,17 @@ window.techData = {
       "key_tickers": []
     },
     {
+      "id": 77662,
+      "category_id": 8,
+      "title": "[포토] 글로벌코넷 부스에서 위성 안테나 - 전자신문",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAVBVV95cUxOYlJTNFVNVVV3V1pnN25FcEVXeG1tdFhXN3RJYnBvOGJnY2dfbk5xdTZIZVVIbUJwcUFIb1AzNGF2b2xrc1BVWS1jMDA0Y0lrVVhySjJ6Y3hVWkd0a3NzLV9yb2RtVk1qOU15bFhwR21ZMWdQc3ZJN1hGVms1LUpQWjhZT0Vic2t2ZjZ6eWFsZnc2V1J0aFhQenZvS1VIWTJIdk1abnVwTS05RTRqSXl5VHBEdUNqZDhkOGFwb0QwOHotN2Z5djRYd0R4UUxtNnNaWkJPd0lIVzA2YkRzSmdHM1lpNmViTXFLeF9aQ1FLU1ZOUmhuR2twTEIzWHNVdmhobHFvQm92QzY0QjFPdkVLYjl4NjdjdGVxeURwZmtuTEhqZDVmU2VKb0I0aGItdkVmSFllcTk2Z000eUJ4d1U5dVNLV29MYjdvSGVFZGV1NVVFZUFvdUU3ZXJ4Z3BpLXhLSldrcXpOR3NEdjZSTDE1TVZTT3ctaC0wYXJ2X3hnOXhiQlpDR0pFNFZsd2ZVdHFteGozeW1ET0FoWmpiWkhaaldzbjhwR3d2Tlppc3JHLTVsekctU2lLeVVkZ1ItNW5SR1ZaQkxDRDdHRXp1NW9aYXk2QVZhbVpLR1Frekxyd0dadVdjallTUVFsdG9ITm1lVmNCNWtNZ1Z6NlM3WU90ZWlhTkd5UGxGV3FCWTljcUM4a1oyN2xWTE5WZjdFV0JobUc5U3M4MW1CS1lkNHd3T2d0SEtpU0g3SmJJREs1NWtUN0V5dlRza1YtYnpkVVprWGl1Q2ZFWXREMWNSRlpJMVE2QVNZZ0pWUHhoc0YyUDRBX0RUejdNQV9XVGE2SjJTUEFsMmRabGdpcFZyY2lHbFBiaTY3UV92U29kckRfS19oWV9EN0Rfb29pUGE2LXA1cWI1dldSQXZpU0FmS2E3dg?oc=5",
+      "published_at": "Sun, 20 Dec 2026 08:02:45 GMT",
+      "summary": "1. 글로벌코넷 부스에서 위성 안테나 제품이 전시됨.\n2. 위성 통신 및 광통신 인프라 관련 하드웨어 기술 흐름을 보여줌.\n3. 관련 전시회를 통한 기업의 제품 홍보 및 비즈니스 연계 가능성 시사.",
+      "tech_stage": "Commercial",
+      "investment_impact": 3,
+      "key_tickers": []
+    },
+    {
       "id": 40411,
       "category_id": 6,
       "title": "HARFKO 2026, 10월 21일 킨텍스서 개막…AI·탄소중립 기술로 냉난방공조 미래 제시 - 냉동공조저널",
@@ -80030,6 +80337,17 @@ window.techData = {
       "key_tickers": []
     },
     {
+      "id": 77614,
+      "category_id": 6,
+      "title": "이비엔(EBN)뉴스센터 - ebn.co.kr",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xaUw2MDdZc0VVT01va09TVW9lblFQM3hUS3NlcGhhazdFQ3ZxNjIwdklUN1owLWVyOGM4dzNJYVVNQmV1c1RHZEFQYmpzcE02ckliUUlQMnVmcWR1M3F3c0V5S1pFQzlTRHBRbXA0N0pQUUZGeXc?oc=5",
+      "published_at": "Sat, 19 Dec 2026 18:48:48 GMT",
+      "summary": "1. 본문 내용이 부재하여 구체적인 기술 정보나 연구 성과를 확인할 수 없습니다.\n2. 언론사 홈페이지 도메인 정보만 포함되어 있어 투자 분석을 위한 데이터가 부족합니다.\n3. 추가적인 기술 문서나 기사 본문이 제공될 경우에만 유의미한 투자 분석이 가능합니다.",
+      "tech_stage": "Laboratory",
+      "investment_impact": 1,
+      "key_tickers": []
+    },
+    {
       "id": 39973,
       "category_id": 6,
       "title": "게임 구성 요소를 짧게 소개하는 힐튼호텔 카지노 정보 카드 - Calgary Roughnecks",
@@ -81327,330 +81645,330 @@ window.techData = {
       ]
     },
     {
-      "id": 77317,
+      "id": 77536,
+      "category_id": 5,
+      "title": "기아, CES 2027 참가…물류 혁신 이끌 新 PBV·로봇 공개 - 더팩트",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JeUdJclVYc3FLMmRmdDhGalQ0LVExSnRTWU83TDNKQ0xLa0V5QTFDb1Y3QlF6N3o5b3EwWWt1MUY4TS1rWGdVdk84V0ZJWFBZbElhc0Z5Y09Gd9IBVEFVX3lxTFB2ZFVOOWVrcXhGQVRMUVVxUGxZUlNYR1RPSWVldmw1a1VBOHZVdXBBcTNsSkpMVldSNGxlQTIteW9qd1hSSGRTWDMxeUxMMEN6eVpwbQ?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:54:38 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77483,
+      "category_id": 5,
+      "title": "케이엔알시스템, 아마존로보틱스에 '로봇용 액추에이터 성능검증 시험기' 공급계약 - 뉴스핌",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94V2RwUnVXTmo0Y1ZLWFhGVjVFY24xcW4tMW1vUnZweXhEeG42NEJmZkE0VDdKWjJBc0tIUHZqU2tfdHkzaDg0YXdneFo2Z0Q4eXU0dVRZWVdEdWgy?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:54:00 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77479,
+      "category_id": 5,
+      "title": "조리로봇 에니아이, 1500만 달러 시리즈A 투자유치…DI로보틱스 설립 - 와우테일",
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qQW5rMGFJcnZBRWduVzVPQzc1SkZMM0ZEdExjemRyRHhyNTBzaHVPT2tvMWZsM0pkSUxfUzltLXp2ZkdTb0ppMk8zVkxFcjg?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:53:37 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77537,
+      "category_id": 5,
+      "title": "휴머노이드 양산 경쟁 본격화…한국피아이엠, MIM 기술로 글로벌 시장 공략 - 뉴스핌",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBubjFHSWdkWEstY2VnYTBiMHBzZDVhZXRoNE45b0dwSUNlaEwzSDlTekItM3FfcFBTeEZWNVVXbW9PaDduc0c5NmxCNDJlRGR4eHhjNU9LMk5yVzct?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:52:00 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77511,
+      "category_id": 5,
+      "title": "“로봇수술 폭넓게 활용”…고대구로, 7000례 달성 - 뉴시스",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IcXN6R1dvdjJjbEZ6V1JWRlVGNWlvbzVLejJBanNvM1Z6VEVNdWc3UkNXRkNBbUlnNkJwSmtEdTY2bm9qVk15ckVHZVNPRzN0VE56QjdEd1pPRjJINnhhT9IBeEFVX3lxTE42VEVwMm5WUlVMdkg0MktiMVNZR21sM2doTnJ0Z2pMRWdXS3BjU1RST2VKSzFsUlNHSkNwWERZcGxfeXBRbnBNeTFxM1dHaFhoSzZWQ2lDRnNGd0I2YmNMOXpoa2xiY3VvRUU3ZVlRcVN6bkUwMHF0Ug?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:51:00 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77506,
+      "category_id": 5,
+      "title": "케이엔알시스템, 아마존 물류로봇 핵심부품 시험장비 공급 - 뉴스퀘스트",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pUnM1MlpaOGZ3bmVBeDh0RVRfdGV0MVJuY0owbUZuWm13SXhzM1BGUmZoa0xFbGlvQ0VlQ3FldVJwM3hGUTdFb2c1a3d1dW15RG5oREtkM0hXblFpSW12dHZQbkJ3LWFVeWtRWUhjdw?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:49:08 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77524,
+      "category_id": 5,
+      "title": "기아, CES 2027서 신규 로봇 공개…PBV·로보틱스 사업 확장 - 아주경제",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SSXV1cnNISkRYQV80VWloQ3RRcGh4U0pKdVMyNDFEVUpyVFZwTS1wRXhPTl92YnQzdGFGeGh5TGdiN1VDamFlSmpub0R0ZjVCODNtQ09fRTA0d9IBWEFVX3lxTE15V2R5ZlpkZ2x4N3FSNzIwMmtEVHh1bnhRSlBqUm9sampaajl6aGdOZlVqTlFqbXV2a3FBTWtSOFJtcjJHLUlLeGxMY1Nzc3hwaDVWSmgxVG0?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:46:25 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77521,
+      "category_id": 5,
+      "title": "케이엔알시스템, 아마존로보틱스에 ‘로봇용 액추에이터 성능검증 시험기’ 공급 - 생생비즈플러스",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55Ty1hYUtiZ01SanFOSWprOHZhMmtyUUVTVHJONUU2aUNZMVZzVHptcmllSlhsS3BGR0xkOW05cW40NWJ2cE83RVZJWDdPVGp3V2djMW1XMW13U0tNby1PQ0tEdTR0dmNhbnBncg?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:45:03 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77509,
+      "category_id": 5,
+      "title": "DI동일, 로봇 제조 법인 'DI로보틱스' 설립…피지컬 AI 진출 - 아시아경제",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CUmRGNzVDYTZ3VVB6eF9yZ3JLZkQxS25HTXZEeFNub0ZXbGxJRHF1Q0gxaWZPTy1wU19kV04tMzI0TmkzSkJXR0U2Zk1XYzktY3hCV2JuOG9sWTdJRlpPaw?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:44:11 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77484,
+      "category_id": 5,
+      "title": "DI동일 \"美조리로봇기업과 합작사 설립…1500만달러 투자도\" - 한국경제",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJZGVuNVh5TTBvODNEQmVYb3F3dWVKQ1RnODBocUszOWdmdFpnYjlHRDdaYTdTcWdOc0JfMkRKUEpGWWpRTFRHd19nd2MxNmowWEtucGZHWWJzZw?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:43:36 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77520,
+      "category_id": 5,
+      "title": "휴톰, 마이크로포트 메드봇과 전략적 업무협약…글로벌 로봇수술 시장 공략 - 아시아경제",
+      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BN01kMElXSmRtSWNPaFZOOU40WlRpU0I0cHhOQTg1MXdBQVRNd3llRF9QenJiWmRKcVdzdlJjbDJzSWV2blcxeXpXNC0zQjlpdTlTUkltVlZOcVBmRnVWbA?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:41:48 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77595,
+      "category_id": 5,
+      "title": "엔비디아 손잡은 獨 애자일 로보틱스..휴머노이드 2000대 생산한다 - 데일리카",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DdXc5dHI2TWc5ZWNsbjQ4aGN2T3ZTRFUyXzFUa21OSVdya3lEOHc1YlVJVXF3TnY3NG0zNDhHd3F2U0VuZkxfX1NySVRoMUphZ2RwT2ZPWGNnU19vMVVweXZoZG8zQlgxa2g3OHo2UjF5YVJkWVE?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:38:45 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77504,
+      "category_id": 5,
+      "title": "\"현대모비스, 램프사업 분할·로봇사업 집중…목표가↑\" - 머니투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aYVg4U3hFajdNb3ZlODREQ2hSNHVVVDQ4Y1BzdmktWXR5aE5sN2RsWnVuWVhHNXZmWXFWMEtucXVrYl9pTTlTSElUOGRXZjRUQmZXNUJ6VWhMaFJsU1lpNEU3S1U3MTYy0gFuQVVfeXFMTUNkZ1FEdVNpUE1Qekt2V19zbFlUX3djQnlaSGlYc1FUVWZBeVJtZGVxbkt0MTdxZ0NCbFV1Q0UteThBdTFnV1I2OW9qVnpwbGFCRUpHX1J3cG1JUGU0dHdlWnBIa2hrOUFPNnNpVFE?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:35:10 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77469,
+      "category_id": 5,
+      "title": "[오늘의 증권가 콜]로봇·주주환원 올라탄 현대모비스 목표주가 상향…롯데쇼핑·SK는 내려 - 한국경제",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0a2toMHFqV0R1dUFOMURwb2paSTFVclltcmF3ZWMxSkxnSVpCa2xqQmQ4ZkdPSkhjMmVDU2ZMZ2dEYXAtY3BrMXh6dGZTcDkyWGF2Q3p6ZVotdw?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:33:52 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77498,
+      "category_id": 5,
+      "title": "군포산업진흥원, 웨어러블 로봇 실증 2단계 추진… 기업 사업화 지원 - 천지일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOQ0o1RmRSWkIwVDlzeHk3UWhJX1RMZ1NHVTc1RDBDaHU2M0I4ZFhTQ3ZFMGdYS19YZkpNTThEYVlPbXdxajZLcHpkMzZPbk42cFpCWkU5RVJmUUotZk9IbEV6TEM0VTJBc1E?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:30:10 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77533,
+      "category_id": 5,
+      "title": "기아, 〈CES 2027〉 참가 PBV·로보틱스 아우르는 미래 모빌리티 비전 제시 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTnBQZFhCNUtVYnlCMHlmTGdka0l0WXo3LVpJb3RCejBveFNvQ3NPMG82MVRBMkZ1UGc3OTF4bzgtVzMzcW12ZnJGVUVOX2c4emQ0b2lBSlN3VGpUajh4S1k0ZHRBZ250b3czNk9IVGlZNS1tT1lWeTNPM2gtc3pwTE5FSGhEcWxMaXM5STlfSmxYSkZt?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:30:00 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77686,
       "category_id": 9,
-      "title": "“양자컴퓨팅 임금님은 벌거벗었다”…아이온큐·리게티·IBM의 현주소는 - 글로벌이코노믹",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOWtwb1dmM2JhTGx5SjJPZVc0NW5tUW1Zay1SbWM0M05zanJXdk1yZUk2Q3c1UV9wVW1HRjk3U0tSbHJFR09fM1BSOHExZTBBR2F4QmVvV3ZYZF82WkRCSGxnOXo5dV82QUZoYTVrNTlKamJnVHVyRzR6Q3JlbGhPUFF3?oc=5",
-      "published_at": "Sat, 19 Dec 2026 23:18:06 GMT",
+      "title": "마이클 세일러 \"사토시 코인 18년째 그대로…양자 대응 서두를 이유 없다\" - 디지털투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0UXA3cjRDazVQV2xtUXp1eVRaRHNYWm5JTkJ0c194VjBJcURGNFhzblBRWm5yNjVRR0ptYnlGcE5XWTF1QTVlOGkyQjZ2OTBOMk1FYXVScnhncDFvcmpMUzB6VVg3MWFjT2tvcF9tQkJ1TzA?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:28:04 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 77208,
-      "category_id": 5,
-      "title": "“I’ll save you, even if I have to crawl”…New humanoid rescue robot puts its whole body to work - 경향신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUdFNSWFNJYXlKWUVjbE1KaFdBdHZveTAzUmNDOVFnQ05aMXRfX0pQUExPV2NqaFc2QzVRdE56eVJjZUdKTVVCelNIYnpVUEc5TFlnbG9YcURhcnh1bUE?oc=5",
-      "published_at": "Sat, 19 Dec 2026 23:12:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77188,
-      "category_id": 5,
-      "title": "LG전자, 서울대와 피지컬 AI 공동연구센터 구축…로봇 원천기술 확보 - 더퍼블릭",
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PdTkxX0hlQjRCc2lud2lCR0ZRRnloSGNfeFhEcTBkUmxhQjBmLUVVSjJZaEROZDl4UHZIWnBuaEV1SnlLa29qVEI0Qk4tS19keUtFWjd2VTRabXlFdExPSHkxbFU3XzliOWpV0gFvQVVfeXFMT2NUT05GNEh1NTFmOUJJOFpHeWQ3dU04eHVnbV9uLTlYaTFaM19NSUNSMTlZVGt0OWtJeW05cU85RmsxcG1FbjJwckdrY3JWX3FEM1FTUHBYd0RvenRmeGd1VTFyUUZQTFYwRktsWDdB?oc=5",
-      "published_at": "Sat, 19 Dec 2026 23:02:05 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77177,
-      "category_id": 5,
-      "title": "로봇 전신 조작 정확도 높이는 피지컬 AI 학습 데이터...보행부터 정밀 물체 조작까지 - 지티티코리아",
-      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XUmY4Z281MVFvd0ZadUFDYU9MNUlpZlBvZk5Zb2U0c0Z0SU9iWWVYajJqT29hVlNnc29vdHNYcHJLQVlJVWlnS1NXR3Q0RERuUVQyNHUxbE1WaUE1blRaVm5HQkExenVYNGc?oc=5",
-      "published_at": "Sat, 19 Dec 2026 23:00:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77169,
-      "category_id": 5,
-      "title": "[영상]“내가 기어가서라도 꼭 구해 줄게요”…사람처럼 온몸 던지는 구조 로봇 나왔다 - 경향신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13NWtaUm5tYTQ3d2c3U216WXF1ZnRjT0VzWTdXN0NLaXRIMXgtaU5Xd3ZYZ0NDRGxhUGs0UlVlRGFyNlJhTUlLLVVBZDJxNWtWTTNCVzJuMncwZ9IBX0FVX3lxTE92NnJaekZFa3ZNbERyUmRWZVZJeXh1dDZRWjhFUUQycENjVlFoLVc1Z2NQMFppckxEcmg3MUt5WFc4WWpfODZIV0RKMGd4azlLeDJGSEZHLVBCTlpLTHBV?oc=5",
-      "published_at": "Sat, 19 Dec 2026 23:00:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77304,
-      "category_id": 9,
-      "title": "금융권, 양자컴퓨터 위협에 공동 대응…23일 양자보안 간담회 - 공감신문",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jZVhxOXdXcnQzV0thZnZUSDJBb0x3SmplOXktazd2VkU1ckFKN2FsbzZKOFpWSnZkSDBnZ24zX2lsSXdJZTFJbWliaGk0Tm9EMjlNU25RbWgxNTFIb1VwbGM3UjJkMTNN?oc=5",
-      "published_at": "Sat, 19 Dec 2026 22:34:25 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77180,
-      "category_id": 5,
-      "title": "'배달 오토바이 금지' 아파트 갈등…로봇·픽업존 해법 찾는다 - 매일경제 마켓",
-      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqSk1CS2RXSVJIRWhjYVQxdkE2WHJtRGtyUTJiazNMM01LalRsSjhyYVRMVXlwSm81bnlxQXZ3QlllWGRUQVJrOUJrTG8wUDdkSVE?oc=5",
-      "published_at": "Sat, 19 Dec 2026 22:31:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77213,
-      "category_id": 5,
-      "title": "로봇도 작업복 입는다…패션업계, 보호의류 시장에 출사표 - 재경일보",
-      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvWlhQaWhGdUlOQjRwc3pleEloc3FQTG54N3BvXzJzdWRyYXVCckNMVU54WUtGUThJeWJqU2ZKV0hxeDdLbzRVaUZCRQ?oc=5",
-      "published_at": "Sat, 19 Dec 2026 22:12:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77327,
-      "category_id": 9,
-      "title": "[사이언스 스코프]2027년, 양자컴퓨터는 슈퍼컴퓨터와 무엇을 풀까 - 아시아경제",
-      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FWDhZVndlM3hfYWpzbmp0U0hia1RHYnlyZUJqQ1VneVR6OVFvRG9KbmV5Z1FwQ3U4cUdHcWNtUmFKenlyYktTQXFiX0lFd3BrdlZ5MWx3OGRkSDRDajJiTk80Zl9PWUp2Y1BLd1luYTZWRFl6?oc=5",
-      "published_at": "Sat, 19 Dec 2026 22:00:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77316,
-      "category_id": 9,
-      "title": "[사이언스 스코프]2027년, 양자컴퓨터는 슈퍼컴퓨터와 무엇을 풀까 - 아시아경제",
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DdjN6RTR1czQ2MmdGQ0xfcGswQVFSNU9meDJSV2VaTmJFUk02NVp4RHRmYjcwTV9xcjB6dDZnWVhVSUczSjBfcnVScU54OEZBcmZ0aFctaHdGNjVKa3VGMU93?oc=5",
-      "published_at": "Sat, 19 Dec 2026 22:00:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77298,
-      "category_id": 9,
-      "title": "[사이언스 스코프]2027년, 양자컴퓨터는 슈퍼컴퓨터와 무엇을 풀까 - 아시아경제",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zX1M2UDAtRlZtcHJRZ0U2OTNMVFVMM0VtcGotclVnVzd2S2JuM2E1aG1NRmRHWTBzejZTVVcydTY3SnhzRTRjUGxHYjhDU3F4UllqaUNJcXBWTWJoRkVnTQ?oc=5",
-      "published_at": "Sat, 19 Dec 2026 22:00:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77175,
-      "category_id": 5,
-      "title": "주연은 로봇·AI 가전…CES 앞서 단독 무대 여는 삼성·LG - IT조선",
-      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2eTlsaEJQZ2x2Yklmdzk3SlpsYm54NmV3T0JEME0wdDhjOWlGNG5tTzg3aWo1QjNqLXpxa3NzaXctZjFoTWZ5MFBMMWZSbE5SenFKWEpTV3JOU1RZdHBoN3p2bjBrcHNqb1RJa0ZmZG7SAXRBVV95cUxPSHI5YzJ5c2JXUWhwWXNJX0l1ajliS1pqLU5BWUZnUXFUc2RHTlhqc1N2UVdJMjZ0MjFLbDlybFFhU0Y4OEpTSkN6NC1HaW1zajlvX01iNE50LWJRWlRNSVJXVU00Nk94TEFRTWpHSVE2TzQwdQ?oc=5",
-      "published_at": "Sat, 19 Dec 2026 22:00:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77172,
-      "category_id": 5,
-      "title": "軍 '로봇개' 입찰 3파전 예고…라이온로보틱스, 현대로템·LIG에 도전장 - 아이뉴스24",
-      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXbnBVYmRhYmx2cm1LZ2FjUE9KaG1aQl9DWlp1YVl6WlRQczVpUUNmcFp1SXloVVpnLTBvR011QVlUYUJTdHBKZjJwdw?oc=5",
-      "published_at": "Sat, 19 Dec 2026 22:00:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77163,
-      "category_id": 5,
-      "title": "200㎞ 밖 뇌혈관 뚫고 2만㎞ 통신망 넘어 심장수술… 수술 로봇 어디까지 왔나 - IT조선",
-      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16LUNIY0hKcnRzaHFfYmdrcGpteVNCV3FPc1RRYVNacUs2YWpWMm9rcmhZQVpReTB6WExISTVNRVhkdVRPZDFxdVQzd2s2aS1qdW9qSmdTRWxFV1AzOUpTX3FMTU9vYVN5SEdsOGhhbG3SAXRBVV95cUxPR3E3c2JjN3dSNHVxVGtZUDljcnFNbjAzUWtKVTZlSjVhYzBScGlkZXNualU2RVptQ3B2dk9iMjdWVmFKVVF3eE56UzVpZURZeVhyVE0wT1JGU2stbWl6MzRNR0NmeEsxQnJweE1oTmlsaF9SNw?oc=5",
-      "published_at": "Sat, 19 Dec 2026 22:00:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77301,
-      "category_id": 9,
-      "title": "금융권, 양자컴퓨터 위협에 공동 대응…양자내성암호 전환 논의 - 연합뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qNWdQa3dpNGFnWEloZml2bUJoOTdiclo0M25xejZjNjFLMVUtWnBmelY2QTZrZDNpV1lYVXNfYmNFMVNiVXFoc1M1dGZiVC1JMEZ3OUdneUhqMVXSAWBBVV95cUxQUENyNjZuUVU4UFNmR0k5aXpjSDZrM1BnRDRlbE9NSlBqX2VKak1hNUdnTVVWTnRsUGpmZGpzLVBWQWdxWXE0WnRES2xiUE5iVXFkRXRLLUYwUW9lTlBRdU8?oc=5",
-      "published_at": "Sat, 19 Dec 2026 21:55:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77165,
-      "category_id": 5,
-      "title": "건설사고 1순위 '추락'…위험 줄일 로봇 가로막는 규제 - 머니투데이",
-      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YOXYyaWYzVDIwS0YtS0lWeWVHaEsyN3dwZFlLSUhkUUlET1FTSUw3UDJRY3VmRWJmVTN1bDRKRWtpd1cyRWFwamZzV2N5c3ZwaTA1bkFIZ25zMXhVSl9NTmRwMmZCckRVbEHSAW9BVV95cUxNTjNzMVFON3BmTFBWY2lPWURuU2RIWE95OEFzNGJtN1lmT3h6OXl6anl0dkx4c2dzLVBjLVptQTRSQjA3Y0N5eUNBN1Ita1dlTnRpR3RhRl9qOTRnRjctM3lCRlBYaVJ4ZEVOdHd1cGc?oc=5",
-      "published_at": "Sat, 19 Dec 2026 21:45:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77164,
-      "category_id": 5,
-      "title": "\"로봇도 옷 입는 시대\"…패션업계, '로봇 전용 슈트' 선점 경쟁 - 연합뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wSGw3T3JUZHlUeHVDY3VqZlFJV2V6bDB2U2xTSDBLZnJTb3FpMjlZdWRrOGJpMm9BRlRZeHFNejcxM3RUZk9GTFgzekxNMmF2VzZpdzhfd2p3OE3SAWBBVV95cUxNcXh3LTJmaWxyeEJaLWFqZTVhZ2p2Ymp5aE9ZZWZval92RzFzWEE3STFCUUlrQXkxa0l0Z0dVLWpkTVhEZTlQTGFVajhDVWZtZmw3QzlxZXFFajhBajJ6Uk0?oc=5",
-      "published_at": "Sat, 19 Dec 2026 21:45:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77098,
+      "id": 77350,
       "category_id": 1,
-      "title": "미국으로 넓어지는 HBM 패키징…한미반도체 지원 거점 검토 - 재경일보",
-      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EWkJKRjR6MklFWUhDM2wwNm42MDBRRDRPSkhiRHBqTjF1aWNrRGx2dkNDRnRNUlFUMlRoMURXN1pPTkVBNDhtQTczRQ?oc=5",
-      "published_at": "Sat, 19 Dec 2026 21:32:00 GMT",
+      "title": "HBM 다음은 SOCAMM?... 심텍부터 대덕전자·삼성전기까지 들썩 - 핀포인트뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfR2RMN0FVWEJxcjcxazZXLUlEc2k4eXlJODJMUUd6cmJLRkFDSXhXN3lfT09tdjhPOFRSOE90Y09teTlqWnZjRjNkdzJnWFZkTVV0eGMzN2Fwdmw1eVRHZ0J1OFI0OFM1NEJsd1Jaay1vcHfSAXdBVV95cUxNZVV4M0U3LVBLeF9PRHEwbzBNYlhSZU4zV0ZlTDJFbUlpUWJ5QU0xUmpobmtzVGNibWFRSnpieTQzZTJ5YklTNUpaQmU1dnBOQWM5VkNlbkMxdXpibjBkT213ZFl2bEJHZWhNUi1QUTJXT2JMOFNCMA?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:23:29 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 77173,
+      "id": 77513,
       "category_id": 5,
-      "title": "품에 안고 \"우리 예쁜이\"...사별 후 생명보험 깨서 '로봇' 키운다[트민자] - 머니투데이",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zMThaNzhSQV9xaVd2TWpXRDBUb050SDhFWE9Dc2UyRlZNQkxiRVdXRUdTSFNSOHVXYmZLQzR4Z3lqX3R4U3ZwQTJqRkpJSXZfSVB5TWRmWWZXS0Ewa2x5QnFiVE5vc1dl0gFuQVVfeXFMT1BWN3o1OHV1ckJGajc2dk1sbm5IRkxJa2Vidk95T25QRElzMjg1Y1FteHd2cnNwWXNzTGlZSENJWHc4UzgwV0lXczg4YVlDYjE4UmZTcnFRbl9yM052bUp4X0JYazVoOS1sTEtNT2c?oc=5",
-      "published_at": "Sat, 19 Dec 2026 21:30:00 GMT",
+      "title": "고대구로병원, 로봇수술 7천례 달성 - 메드월드뉴스",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aYVZQVDh0cFNNSlBBd0F2cnJudmtESnhWZjE0TERzODU4Y004T3dGSW1KRmlVT1BPSGtRZDFlYWRpWm1jd21lX2ZMR2N6RFN1QlEtMXVTUE5SMHJnZkpGMG41dExEWmp3T0w0Wg?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:23:11 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 77090,
-      "category_id": 1,
-      "title": "마이크론, 미국내 첫 HBM 패키징공장…한국 장비업계에 새 기회 - 매일경제 마켓",
-      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pM3NEbmstNFdrQTRXbk16TTFGQ1lCcHJETGExNDJfLXdmYmZUaW8wTXJUQ1lIZkhCakNPN3dIVG8wSG1QckZURkV4eFVncmg2YUE?oc=5",
-      "published_at": "Sat, 19 Dec 2026 21:11:01 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77207,
+      "id": 77579,
       "category_id": 5,
-      "title": "[법조 인사이드] 서빙 로봇이 뜨거운 국물 쏟았다… 누가 배상해야 하나 - Chosunbiz",
-      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLU8xdnFEMzRHa2taSDFmNXIybnoxYldxOGlDV0xpa3VDMDBhQTB3TGM4S1o2YWtkSkNEMmxGelRwRTl5OTlPSl9HeWJSV01OTTZPQks0VUNuclViZ19QeUgxaklOMWxrRXhld0JqNmZxMHVTZ1hMZUVRQ1Rrc2hoMFdoMNIBlwFBVV95cUxNZWtFMVplYzhMTXlKMHhGYWhxV2FueW9rcDhEQnBVZ3c0aFhKWkwxMlpycTA5SmpBX3pydUdHU0dUSXIxcTR5T0R6LXlLOXc2bzd0WFVXdEE2RVFBSXZwQkRNUEptSVJ2RnQtSGRrZXlrV0ZzalBRLU9nR3VIeWZhQkZmd0lzRFBLR3NFcGRwTUtGX2wyNC1J?oc=5",
-      "published_at": "Sat, 19 Dec 2026 21:07:15 GMT",
+      "title": "[기업해부 HD현대 ⑨] 사람이 일군 조선산업, AI와 로봇으로 그리는 미래 - https://www.ppss.kr/",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KblFXcVVpM2lKVy1zeXRCRkZ0VXljVi16RE9jZzc1RE14b2NtTDN2TElhQnlsYzhBVlk1ZG5CUXltTUN1UkJlT2xsUUdnNWcwM2w1RGVIaHE4cUJyNXAxc2hXTUc?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:17:42 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 77305,
+      "id": 77514,
+      "category_id": 5,
+      "title": "우크라이나 전쟁서 현실화하는 로봇 전투…중국 군용 휴머노이드 개발 속도에 미국 경계 - 파이낸스투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zQXY0ekU1OG95czdwQTgtNWlYTkhmUG9JUmJxdmF4WHNLdi1vNVdMTkl1SlFWRjVqV05jNHBnRUtFaGZxQ3F4Z0ZNczB6WXdISDhiemxoTnB1bG9Qd3hIS2tuUW1Sb2tBX2p6SA?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:15:35 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77699,
       "category_id": 9,
-      "title": "양자컴퓨터 불안에 급락한 하이프…수익 대비 투자 매력 부각 - 토큰포스트",
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ueFFmVjlWWEFSY1gyT3RQWnViZWFqOTRpZkk1eGhZVGlBRnRWVmEySi11RmhVYVFkYUw3REZMVlk3OS1sMkhMUllmcFVBLUZQRC1Rb20xeWJqbmfSAWBBVV95cUxOa0NQNVIxS1FSQ3JKMjMzeW5mRkxHY1JocktQWXBsVnRBMVhjcE1WbG9pSXFNbTZIU3UwWDY3ZXFndnhwbksxeHZQdDA4U0ltbXRRU3dLNEloUWNpc1NIVno?oc=5",
-      "published_at": "Sat, 19 Dec 2026 21:06:40 GMT",
+      "title": "솔라나, 양자내성 합의 보안 제안 ‘SIMD-0772’ 공개…전환 로드맵 2027년 1분기·2월로 가속 - 블록체인투데이",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OSExlQnNNazNtVWJGN2hMUVRVOFl3QjlYY2F6SjBVeDBmWVJTMWtsOEtKNGwtem9uWTN4TmtTMWxaU2c1WGZGei1mQ1lIcER5NFJfbUNONU1USGY1cnRYU3NzcnBHa3lUeF9CWHEwNEg?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:15:00 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 77109,
-      "category_id": 1,
-      "title": "제이앤티씨 5%대 상승…유리기판주 혼조세 - CBC뉴스",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBb0ktLXdSOGV2dUs2d25WRXJmY3d3VVVuUUVSVTZPM3hkbUxHaFVPV0swQ1VFR0xlTEwzSkQzU3ljYU1nRzJVU1hHWktxRDlxd1FHNm9acVhJeFhoUWl0aFZyTngyNkRi?oc=5",
-      "published_at": "Sat, 19 Dec 2026 21:05:00 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77310,
+      "id": 77676,
       "category_id": 9,
-      "title": "AI 암호 위협에 美NSA·빅테크 '화들짝'…네이버는 10개월 전 대비했다 - 뉴시스",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEOWFybVFqbXhod2V4VC1nMlhFdW1ndjd0bmdibE9uNkFMSzJ6NTZhX0FGUFpuV0dvaGxDTXNmZVdJNHU0R3dnM2pqTGNiTDVPZ2ZRZ0dwb2k3djRjQzRMQtIBeEFVX3lxTE4zQnFHUjhDd3lSalpiUEZ2aTJhRGgyc2x4TDd2OUhhLVRjTUY3U0U2LVl3b3lyOS04YTg0aHlfX0pfTTBXcGlJVVZHWUdhaTViLXdUSGFUT2o5Z3RfYVBNVERxLWw4WlJSTWhrLV9VclQxR2dBZEJLdA?oc=5",
-      "published_at": "Sat, 19 Dec 2026 21:00:00 GMT",
+      "title": "비트코인 양자 대응 두고 이견...“선택권 우선” vs “보안 우선” - 디지털애셋",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YUnpWWFF6QzNyRG9WcW9SU1RSNEhGc3p3bUQ1eXVhcklCcURNcGNiZ1N6Q3M1MGRIcHUtWFFOQ25NSzFWcHZvYnF2VHRrS2xval9KZkJYalRWMHYzS1ZVTElRbTN6VnlGdmk2cno4NjJIdw?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:06:06 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 77185,
+      "id": 77470,
       "category_id": 5,
-      "title": "자동차 할부만 한다고?…이젠 ‘공장 로봇’도 할부·리스한다 - www.dt.co.kr",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93a2V4NFdCNU5xNEowd1Q2X0dHSGQwc1oyb25tM2xtcW94R1duSndOUk13blE0LUp6RXBadkhBbTRIQl8xalRTMXdXNk92QQ?oc=5",
-      "published_at": "Sat, 19 Dec 2026 21:00:00 GMT",
+      "title": "이동원 오스테오닉 대표 \"30억에 산 것은 척추수술로봇이 아닌 기반기술\" - 이데일리",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYzhHUTZ3ZFB4R3VQYTkwRGl4Y0NBWTJBTlQ4N3RVMlgtczhmMkRwYTR6U0k4N2VWU3h1ZVVBVTZtTWRVQzhCUUoyc1k0WjFzSlQ4SThMUXdJUDk0UU41S0dRdnEwekZiVVkySEtGWXNsaEVRSGxvMkVBeWZjMlVhcg?oc=5",
+      "published_at": "Sun, 20 Dec 2026 23:01:04 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 77120,
-      "category_id": 1,
-      "title": "[2026결산/반도체] 사상 최대 실적 쓴 K-반도체… `HBM4·비메모리·인프라` 3色 승부수 - 디지털데일리",
-      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51dEt4ZGFFVWVxQVV2Y2dNS1B6VHhiWFU0dmdTanhMejJsVVVrank5OVdtV2N2YTFhVmMybDhNay1sWmZkTmdOU3d3dGMwRkl1YWp2V1lTMVlkbTJZa3BlbEFyU0M?oc=5",
-      "published_at": "Sat, 19 Dec 2026 21:00:00 GMT",
+      "id": 77419,
+      "category_id": 2,
+      "title": "전기차 배터리 폐기로 양극 활물질 스크랩 원료 확대…2035년까지 성장 - IndexBox",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS3FWSUxnb2xMdjBjWlN0RXJab1pkNmtNVXJXZElmbjJTZ0hFOFRRMVEtWUVQMThqMzI1Wld5YTBJNjlzQXgzeTIxNi0zZFRxanhiOEY5TjFtTFNtdDhuSHU3OXduSVhWVFVKeXdoRng5b3pIN3dwS281dmN3S1FSOW1WTWFUVzhZZDZDdkdydkp0VjREb09zaWN0WElGVWlabWxVYmxxMEczTW5zQlZ3Q01PLTA2M1Vwb3lMaGFObERtWC1tM0tDS09R?oc=5",
+      "published_at": "Sun, 20 Dec 2026 22:56:18 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 77122,
-      "category_id": 1,
-      "title": "\"AI 붕괴 아닌 건전한 재편…반도체 넘어 '진짜 승자' SW에 주목해야\" - 뉴시스",
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uOUYtZTNRVF9OalR4MkJ5WjNQeGtTVlZtMzdjOXJXLU84Tk1VU0FVZEhnRWxFNE1PNVNtNGtiaV9ZanRxV2xPUnFlX2d5Rm4yZUZOdUFnWUgxSFlhYnNJNtIBeEFVX3lxTE1iLU5HeVBHeHFNTVQ1SGJoWS0tQy16aWpuSXV0VmpYdVBJbktHbnE2Ti1PYlcxZTVpdms2OW94cEZBaDQtWVd5LVpPNk5TZWN4V0JIcEhfeFlBd2RPYndTeGREMGJvNzJkT3hQWjVfV3pvQ09EQ0dqNw?oc=5",
-      "published_at": "Sat, 19 Dec 2026 20:00:00 GMT",
+      "id": 77420,
+      "category_id": 2,
+      "title": "전기차 배터리 폐기·기가팩토리 스크랩 증가에 코발트 함유 배터리 스크랩 시장 2035년까지 성장 - 뉴스 및 통계 - IndexBox",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR2lMUi1VZF92RHVMMVNtOFF1aTRENjlQNks3RjJXTUJfSkowaXBJWFhsT0Vrd2I1TDVzaDJHTlFpUXVTVUJzQWQtVUx4Q194eVhmaWl4TmsxcXE2WUVRNWNjbTd3QUllRXAzLXBMQXVvdWhPZ3A0X0JPRjRWLWtPZU1JWHI3c1didnpRYjl0SlBwbTZfUlVmdXVJVTExcmhOcDgtTjQ1R0RXUlZpWkVwaGotMV8yZ1V6T2N4dUVQelpEb1RRd0VCODUzNTNTZFZyTnRDRWVB?oc=5",
+      "published_at": "Sun, 20 Dec 2026 22:51:17 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 77187,
+      "id": 77500,
       "category_id": 5,
-      "title": "中 반고체 양산차 잇단 출시, 국내 3사는 기존 설비·로봇으로 차별화 - 글로벌이코노믹",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM0dpbkNDc2l1TXBIZDdsQl8yN3hDZDdaaHBOdFRRNkdLLUxCQ1FMYnJrSTZEUk82S0NBS3o4WEd6QTVudlY3YUdMOE9uaV96V0ZnM1dzU3BQc2VDczdmX1Q5a09id2ExeUtuV24yZm5SVXQ1ZVZGckRSUVZQN21ZRUpB?oc=5",
-      "published_at": "Sat, 19 Dec 2026 18:30:00 GMT",
+      "title": "‘반도체·로봇부터 일하는 AI까지’…2027년 주목할 AI 트렌드 5가지 [트랜D] - 중앙일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zVmh0dlE0NGMwQnhlYUZXejBtTzczMWpJWGpmeE1LSTFldW9YQW9FSml2bjAtcTJYMW1SdzBtQWRIcEJaby1ZSVFBVXBwc3FST0dJRFFB?oc=5",
+      "published_at": "Sun, 20 Dec 2026 22:49:40 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
       "key_tickers": []
     },
     {
-      "id": 77128,
-      "category_id": 1,
-      "title": "원익머트리얼즈, SK하이닉스와 EUV 주석 박막 특허 공동 출원 - 지디넷코리아",
-      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80RGZkWTM5Nm9zY3Bob3RzRWFPMmxtNm5sbWNaWlNPampfRE1scUpNZmsyNmhRLUk1aUtuckNxUjJNYjF0LUw5MWQ5UjNKYlNDN2gzbzZ3?oc=5",
-      "published_at": "Sat, 19 Dec 2026 17:45:38 GMT",
-      "summary": null,
-      "tech_stage": null,
-      "investment_impact": null,
-      "key_tickers": []
-    },
-    {
-      "id": 77224,
+      "id": 77568,
       "category_id": 5,
-      "title": "\"충격\" 中 배드민턴 103주 세계 1위, AI 로봇에 4-21 참패…듀스 접전 끝에 2~3G 따내고 역전승→\"약점이 거의 없다\" - www.xportsnews.com",
-      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QOEtvem43aVFDNldDdTN1dzFteUpsUzIyWjE3bXBXMWRpbmN5ZUF2aTFCSTVuYXVYTDcxcF9FMEp5all4WU5YZ1B5M3BKaXBGTE9UQg?oc=5",
-      "published_at": "Sat, 19 Dec 2026 17:32:19 GMT",
+      "title": "‘반도체·로봇부터 일하는 AI까지’…2027년 주목할 AI 트렌드 5가지 [트랜D] - 미주중앙일보",
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jX09RTUZibmlfc0VXM3g2ZUZVeW1PcVZ0Rk9aVFJzV2hQa3dwUkFSQjFkRGNZMlotR1ZKREZNTE5VamdndURDelpSUGhPVFJoNk9UX0NmbVhrcnRkMFJ3VXp3?oc=5",
+      "published_at": "Sun, 20 Dec 2026 22:49:00 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77362,
+      "category_id": 1,
+      "title": "2030년 2.8조 달러 반도체 대전…’대외 불확실성’ 커진 삼전닉스 By FinancialPost - Investing.com 한국어",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mdnh4STUxeTQ0dktDMUg1cndmejVEdlR3SVNEQ1laOE1xXzBGb1FmS2pCRWpac3ZJLVc5OTBTcGNXX1BhaXZ1VHl6US1WYllXdUN1dFp1aVJYX0h6ZXRqMk1jdVZSbFlVT2JSYUNmc2c?oc=5",
+      "published_at": "Sun, 20 Dec 2026 22:49:00 GMT",
+      "summary": null,
+      "tech_stage": null,
+      "investment_impact": null,
+      "key_tickers": []
+    },
+    {
+      "id": 77503,
+      "category_id": 5,
+      "title": "에이딘로보틱스, 英 UCL과 지능형 산업현장 점검 로봇 공동 개발 - 데이터넷",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkMVpYMHBrVi1kOGNVMU9wVGhLVzBaZmJ4TkZKZDFySXdRdGJJS1BCeTJMN1dSQzM2b2pDVUlIS2xFTnBJclhxU1JabURkcXRZMHI2MTdaX2I1QnJwcjRfMXkzX1JVYUJubC1ucw?oc=5",
+      "published_at": "Mon, 21 Dec 2026 00:00:00 GMT",
       "summary": null,
       "tech_stage": null,
       "investment_impact": null,
